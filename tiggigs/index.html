@@ -730,7 +730,11 @@ function canonRoles(raw) {
 }
 function userCategories() { return new Set(canonRoles(userRole).map(r => ROLE_CATEGORY_MAP[r])); }
 // Returns the role needed if this job is outside the freelancer's roles, else null
+// Role lock switched off (Dec 2026): every Active freelancer can claim every job.
+// Set ROLE_LOCK_ENABLED = true to restore "designers claim design jobs only" etc.
+const ROLE_LOCK_ENABLED = false;
 function lockedRoleFor(job) {
+  if (!ROLE_LOCK_ENABLED) return null;
   if (!email) return null;
   const cats = userCategories();
   if (!cats.size || cats.has(job.jobCategory)) return null;
