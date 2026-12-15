@@ -733,6 +733,8 @@ function userCategories() { return new Set(canonRoles(userRole).map(r => ROLE_CA
 // Role lock switched off (Dec 2026): every Active freelancer can claim every job.
 // Set ROLE_LOCK_ENABLED = true to restore "designers claim design jobs only" etc.
 const ROLE_LOCK_ENABLED = false;
+// Monthly 5-claim cap switched off (Dec 2026) so staff can log completed jobs freely.
+const CLAIM_CAP_ENABLED = false;
 function lockedRoleFor(job) {
   if (!ROLE_LOCK_ENABLED) return null;
   if (!email) return null;
@@ -1105,7 +1107,7 @@ function render() {
           <span class="text-xs font-bold flex items-center gap-1">Request access <span class="material-symbols-outlined" style="font-size:14px">arrow_forward</span></span>
         </button>`;
       }
-    } else if (email && monthlyClaimCount >= 5) {
+    } else if (CLAIM_CAP_ENABLED && email && monthlyClaimCount >= 5) {
       claimBtn = `<div class="relative group/tip">
         <button class="w-full py-3 px-4 rounded-xl bg-[#fef3c7] text-[#92400e] font-bold text-sm cursor-default">Limit Reached</button>
         <div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-60 bg-[#1c1b1b] text-white text-xs rounded-xl px-3 py-2.5 opacity-0 group-hover/tip:opacity-100 transition-opacity pointer-events-none text-center leading-relaxed z-10 shadow-lg">
