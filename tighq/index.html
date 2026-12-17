@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TigHQ — T. Nagar, Chennai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Anek+Tamil:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black:   #110F0E;
+    --surface: #181514;
+    --card:    #1F1C1A;
+    --border:  #2C2825;
+    --red:     #C62717;
+    --amber:   #EA9111;
+    --blue:    #0D72B7;
+    --white:   #FFFFFF;
+    --offwhite:#F5F5F0;
+    --muted:   #888888;
+    --dim:     #444444;
+  }
+
+  body {
+    font-family: 'Anek Tamil', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .jersey { font-family: 'Jersey 15', monospace; letter-spacing: .02em; }
+  h1,h2,h3{letter-spacing:-1.5px;font-weight:700}
+  a { text-decoration: none; color: inherit; }
+  img { display: block; max-width: 100%; }
+
+  @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+  @keyframes blink   { 0%,49%{opacity:1} 50%,100%{opacity:0} }
+  @keyframes floatUp { from{transform:translateY(0)} to{transform:translateY(-6px)} }
+
+  .photo {
+    background: repeating-linear-gradient(135deg,#1A1A1A,#1A1A1A 11px,#1E1E1E 11px,#1E1E1E 22px);
+    display:flex; align-items:flex-end; padding:18px; border:1px solid var(--border);
+  }
+  .photo span { font-family:'Jersey 15',monospace; font-size:12px; color:var(--dim); }
+
+  /* ── TAG PILL ── */
+  .tag {
+    font-family:'Jersey 15',monospace; font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; padding:4px 10px; border-radius:2px; display:inline-block;
+  }
+  .tag-red   { background:var(--red);   color:var(--white); }
+  .tag-amber { background:var(--amber); color:var(--black); }
+  .tag-blue  { background:var(--blue);  color:var(--white); }
+  .tag-outline { border:1px solid var(--border); color:var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     NAV
+══════════════════════════════════════════════════ -->
+<nav style="background:var(--black);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border);">
+  <div style="max-width:1240px;margin:0 auto;padding:18px 40px;display:flex;align-items:center;justify-content:space-between;">
+
+    <!-- LOGO -->
+    <a href="/" style="display:flex;align-items:center;gap:10px;">
+      <!-- laptop mark on white pill -->
+      <div style="background:#fff;border-radius:4px;padding:4px 7px;display:flex;align-items:center;justify-content:center;height:38px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="410 76.5 429 459" height="30" width="28">
+          <path fill="#000000" d="M470.399,164.835L422.677,228.307C414.496,239.187 412.224,253.408 416.607,266.296L496.063,499.925C504.640,525.144 532.588,538.041 557.343,528.203L809.310,440.250C826.678,434.187 837.204,416.549 834.293,398.385L821.278,317.168L470.399,164.835"/>
+          <path fill="#ffffff" stroke="#000000" stroke-width="10" d="M773.994,369.928L605.244,428.588C574.220,439.373 540.328,422.965 529.543,391.942L470.883,223.192C460.099,192.168 476.506,158.275 507.530,147.491L676.280,88.831C707.304,78.046 741.196,94.453 751.980,125.477L810.641,294.227C821.425,325.251 805.018,359.144 773.994,369.928"/>
+          <path fill="#ffffff" d="M532.296,511.607L532.296,511.607C529.096,510.453 527.436,506.924 528.590,503.723L548.183,449.355C549.337,446.155 552.866,444.495 556.067,445.649C559.267,446.802 560.927,450.332 559.773,453.532L540.179,507.900C539.026,511.101 535.497,512.760 532.296,511.607"/>
+          <!-- T -->
+          <path fill="#c62717" d="M518.2425967448289 177.8219070439045 577.1975324012474 157.32850567594687 584.0286661905666 176.98015089475302 564.3770209717604 183.81128468407223 591.7015561290373 262.41786555929684 572.0499109102311 269.24899934861605 544.7253757529543 190.64241847339144 525.0737305341481 197.47355226271065Z"/>
+          <!-- I -->
+          <path fill="#ea9111" d="M590.2265444987352 152.7994461064045 609.8781897175413 145.9683123170853 644.0338586641374 244.22653841111605 624.3822134453312 251.05767220043526Z"/>
+          <!-- G -->
+          <path fill="#0d72b7" d="M687.2972962003096 199.81943169984697 693.8478446065783 197.54238710340724 689.2937554136988 184.4412902908698 676.1926586011614 188.99537948374928 669.3615248118422 169.34373426494312 702.1142668431858 157.95851128274444 718.0535790182639 203.81235012662546 711.5030306119952 206.0893947230652 713.7800752084349 212.63994312933391 707.2295268021662 214.91698772577365 709.506571398606 221.46753613204237 670.2032809609937 235.1298037106808 667.9262363645539 228.57925530441207 661.3756879582852 230.8562999008518 659.0986433618455 224.3057514945831 652.5480949555767 226.58279609102283 627.5006043947396 154.52676362206694 634.0511528010084 152.2497190256272 631.7741082045686 145.69917061935848 638.3246566108373 143.42212602291875 636.0476120143976 136.87157761665003 675.3509024520099 123.20931003801162 677.6279470484496 129.75985844428033 684.1784954547184 127.4828138478406 686.4555400511581 134.0333622541093 693.0060884574268 131.75631765766957 697.5601776503063 144.857414470207 677.9085324315001 151.68854825952621 675.6314878350604 145.1379998532575 655.9798426162542 151.9691336425767 658.256887212694 158.51968204884543 651.7063388064253 160.79672664528516 667.6456509815034 206.65056548916618 674.1961993877721 204.37352089272645 676.4732439842119 210.92406929899516 689.5743407967493 206.3699801061157Z"/>
+          <!-- H -->
+          <path fill="#000000" d="M651.3427666441676 328.4691223221198 625.1405730190927 337.57730070787875 638.8028405977311 376.88059114549105 619.151195378925 383.71172493481026 584.9955264323289 285.4534988407795 604.6471716511351 278.6223650514603 618.3094392297735 317.9256554890726 644.5116328548484 308.81747710331365 630.8493652762099 269.51418666570135 650.5010104950161 262.68305287638213 684.6566794416121 360.9412789704129 665.005034222806 367.7724127597321Z"/>
+          <!-- Q -->
+          <path fill="#000000" d="M727.8742615323408 316.550144590472 734.4248099386095 314.27309999403224 718.4854977635314 268.4192611501512 711.9349493572627 270.69630574659095 709.6579047608229 264.14575734032223 696.5568079482855 268.6998465332017 698.8338525447252 275.2503949394704 692.2833041384565 277.52743953591016 708.2226163135347 323.3812783797912 714.7731647198034 321.10423378335145 717.0502093162431 327.65478218962016 730.1513061287806 323.1006929967407ZM730.431891511831 345.0293828119866 710.7802462930249 351.8605166013058 708.5032016965852 345.3099681950371 701.9526532903164 347.5870127914768 699.6756086938767 341.0364643852081 693.125060287608 343.31350898164783 668.0775697267709 271.25747651269194 674.6281181330396 268.9804319162522 672.3510735365999 262.4298835099835 678.9016219428686 260.15283891354375 676.6245773464289 253.60229050727503 715.9278677840412 239.9400229286366 718.2049123804809 246.49057133490533 724.7554607867496 244.2135267384656 727.0325053831893 250.7640751447343 733.5830537894581 248.48703054829457 758.6305443502952 320.54306301725046 745.5294475377577 325.09715221012993 747.8064921341975 331.64770061639865 760.9075889467349 327.0936114235192 767.7387227360541 346.74525664232533 741.5365291109792 355.8534350280843 739.2594845145395 349.30288662181556 732.7089361082708 351.5799312182553Z"/>
+        </svg>
+      </div>
+      <!-- wordmark -->
+      <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:22px;letter-spacing:.04em;">
+        <span style="color:var(--red);">T</span><span style="color:var(--amber);">I</span><span style="color:var(--blue);">G</span><span style="color:var(--white);">HQ</span>
+      </div>
+    </a>
+
+    <!-- LINKS -->
+    <div style="display:flex;align-items:center;gap:28px;">
+      <div style="display:flex;gap:24px;font-size:14px;font-weight:400;color:var(--muted);">
+        <a href="#space"      style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">The Floor</a>
+        <a href="#studios"    style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">Studios</a>
+        <a href="#about"      style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">About</a>
+        <a href="#membership" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">Membership</a>
+      </div>
+      <a href="#tour" style="background:var(--red);color:#fff;padding:10px 20px;border-radius:3px;font-family:'Jersey 15',monospace;font-size:14px;letter-spacing:.05em;">BOOK A TOUR →</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════ -->
+<section style="background:var(--black);min-height:88vh;display:flex;align-items:center;">
+  <div style="max-width:1240px;margin:0 auto;padding:80px 40px;display:grid;grid-template-columns:1.1fr 0.9fr;gap:60px;align-items:center;width:100%;">
+
+    <div>
+      <!-- eyebrow -->
+      <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.2em;color:var(--red);margin-bottom:28px;text-transform:uppercase;">
+        // T. Nagar, Chennai — Est. 2026
+      </div>
+      <!-- headline -->
+      <h1 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:76px;line-height:1;letter-spacing:-2px;margin-bottom:28px;font-weight:700;">
+        Where Chennai<br>comes to<br>
+        <span style="color:var(--red);">make things.</span>
+      </h1>
+      <!-- body -->
+      <p style="font-size:18px;line-height:1.65;color:var(--muted);max-width:490px;margin-bottom:40px;font-weight:300;">
+        Hot desks. Edit stations. A podcast studio, a kitchen shoot floor, a stream pod. All under one roof in T. Nagar. No monthly lock-ins if you don't need them.
+      </p>
+      <!-- CTAs -->
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+        <a href="#tour" style="background:var(--red);color:#fff;padding:14px 28px;border-radius:3px;font-family:'Jersey 15',monospace;font-size:16px;letter-spacing:.05em;">BOOK A TOUR →</a>
+        <a href="#membership" style="background:transparent;border:1px solid var(--border);color:var(--white);padding:14px 28px;border-radius:3px;font-size:15px;font-weight:400;">See membership</a>
+      </div>
+      <!-- stats row -->
+      <div style="display:flex;gap:40px;margin-top:52px;padding-top:40px;border-top:1px solid var(--border);">
+        <div>
+          <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:36px;color:var(--amber);">6</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:4px;">Hot Desks</div>
+        </div>
+        <div>
+          <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:36px;color:var(--white);">3</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:4px;">Edit Stations</div>
+        </div>
+        <div>
+          <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:36px;color:var(--red);">2</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:4px;">Studios</div>
+        </div>
+        <div>
+          <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:36px;color:var(--white);">1</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:4px;">Stream Pod</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO LOGO CARD -->
+    <div style="position:relative;">
+      <!-- big logo card on white bg -->
+      <div style="background:#fff;border-radius:8px;padding:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:4/5;position:relative;overflow:hidden;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="410 76.5 429 459" style="width:70%;max-width:260px;">
+          <path fill="#000000" d="M470.399,164.835L422.677,228.307C414.496,239.187 412.224,253.408 416.607,266.296L496.063,499.925C504.640,525.144 532.588,538.041 557.343,528.203L809.310,440.250C826.678,434.187 837.204,416.549 834.293,398.385L821.278,317.168L470.399,164.835"/>
+          <path fill="#ffffff" stroke="#000000" stroke-width="10" d="M773.994,369.928L605.244,428.588C574.220,439.373 540.328,422.965 529.543,391.942L470.883,223.192C460.099,192.168 476.506,158.275 507.530,147.491L676.280,88.831C707.304,78.046 741.196,94.453 751.980,125.477L810.641,294.227C821.425,325.251 805.018,359.144 773.994,369.928"/>
+          <path fill="#ffffff" d="M532.296,511.607C529.096,510.453 527.436,506.924 528.590,503.723L548.183,449.355C549.337,446.155 552.866,444.495 556.067,445.649C559.267,446.802 560.927,450.332 559.773,453.532L540.179,507.900C539.026,511.101 535.497,512.760 532.296,511.607"/>
+          <path fill="#c62717" d="M518.2425967448289 177.8219070439045 577.1975324012474 157.32850567594687 584.0286661905666 176.98015089475302 564.3770209717604 183.81128468407223 591.7015561290373 262.41786555929684 572.0499109102311 269.24899934861605 544.7253757529543 190.64241847339144 525.0737305341481 197.47355226271065Z"/>
+          <path fill="#ea9111" d="M590.2265444987352 152.7994461064045 609.8781897175413 145.9683123170853 644.0338586641374 244.22653841111605 624.3822134453312 251.05767220043526Z"/>
+          <path fill="#0d72b7" d="M687.2972962003096 199.81943169984697 693.8478446065783 197.54238710340724 689.2937554136988 184.4412902908698 676.1926586011614 188.99537948374928 669.3615248118422 169.34373426494312 702.1142668431858 157.95851128274444 718.0535790182639 203.81235012662546 711.5030306119952 206.0893947230652 713.7800752084349 212.63994312933391 707.2295268021662 214.91698772577365 709.506571398606 221.46753613204237 670.2032809609937 235.1298037106808 667.9262363645539 228.57925530441207 661.3756879582852 230.8562999008518 659.0986433618455 224.3057514945831 652.5480949555767 226.58279609102283 627.5006043947396 154.52676362206694 634.0511528010084 152.2497190256272 631.7741082045686 145.69917061935848 638.3246566108373 143.42212602291875 636.0476120143976 136.87157761665003 675.3509024520099 123.20931003801162 677.6279470484496 129.75985844428033 684.1784954547184 127.4828138478406 686.4555400511581 134.0333622541093 693.0060884574268 131.75631765766957 697.5601776503063 144.857414470207 677.9085324315001 151.68854825952621 675.6314878350604 145.1379998532575 655.9798426162542 151.9691336425767 658.256887212694 158.51968204884543 651.7063388064253 160.79672664528516 667.6456509815034 206.65056548916618 674.1961993877721 204.37352089272645 676.4732439842119 210.92406929899516 689.5743407967493 206.3699801061157Z"/>
+          <path fill="#000000" d="M651.3427666441676 328.4691223221198 625.1405730190927 337.57730070787875 638.8028405977311 376.88059114549105 619.151195378925 383.71172493481026 584.9955264323289 285.4534988407795 604.6471716511351 278.6223650514603 618.3094392297735 317.9256554890726 644.5116328548484 308.81747710331365 630.8493652762099 269.51418666570135 650.5010104950161 262.68305287638213 684.6566794416121 360.9412789704129 665.005034222806 367.7724127597321Z"/>
+          <path fill="#000000" d="M727.8742615323408 316.550144590472 734.4248099386095 314.27309999403224 718.4854977635314 268.4192611501512 711.9349493572627 270.69630574659095 709.6579047608229 264.14575734032223 696.5568079482855 268.6998465332017 698.8338525447252 275.2503949394704 692.2833041384565 277.52743953591016 708.2226163135347 323.3812783797912 714.7731647198034 321.10423378335145 717.0502093162431 327.65478218962016 730.1513061287806 323.1006929967407ZM730.431891511831 345.0293828119866 710.7802462930249 351.8605166013058 708.5032016965852 345.3099681950371 701.9526532903164 347.5870127914768 699.6756086938767 341.0364643852081 693.125060287608 343.31350898164783 668.0775697267709 271.25747651269194 674.6281181330396 268.9804319162522 672.3510735365999 262.4298835099835 678.9016219428686 260.15283891354375 676.6245773464289 253.60229050727503 715.9278677840412 239.9400229286366 718.2049123804809 246.49057133490533 724.7554607867496 244.2135267384656 727.0325053831893 250.7640751447343 733.5830537894581 248.48703054829457 758.6305443502952 320.54306301725046 745.5294475377577 325.09715221012993 747.8064921341975 331.64770061639865 760.9075889467349 327.0936114235192 767.7387227360541 346.74525664232533 741.5365291109792 355.8534350280843 739.2594845145395 349.30288662181556 732.7089361082708 351.5799312182553Z"/>
+        </svg>
+        <!-- floating badge -->
+        <div style="position:absolute;bottom:24px;right:24px;background:var(--black);color:var(--white);font-family:'Jersey 15',monospace;font-size:11px;padding:7px 12px;border-radius:3px;letter-spacing:.1em;">T. NAGAR, CHENNAI</div>
+        <!-- colored accent bar -->
+        <div style="position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#C62717 33%,#EA9111 33% 66%,#0D72B7 66%)"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     TICKER
+══════════════════════════════════════════════════ -->
+<div style="background:var(--red);overflow:hidden;padding:12px 0;border-top:2px solid #A01E10;border-bottom:2px solid #A01E10;">
+  <div style="display:flex;width:max-content;animation:marquee 22s linear infinite;">
+    <span style="font-family:'Jersey 15',monospace;font-size:14px;letter-spacing:.18em;color:#fff;white-space:nowrap;padding:0 60px;">
+      HOT DESKS &nbsp;●&nbsp; EDIT STATIONS &nbsp;●&nbsp; PODCAST STUDIO &nbsp;●&nbsp; KITCHEN SHOOT FLOOR &nbsp;●&nbsp; STREAM POD &nbsp;●&nbsp; T. NAGAR, CHENNAI &nbsp;●&nbsp; THE INTERNET GENERATION &nbsp;●&nbsp;
+    </span>
+    <span style="font-family:'Jersey 15',monospace;font-size:14px;letter-spacing:.18em;color:#fff;white-space:nowrap;padding:0 60px;">
+      HOT DESKS &nbsp;●&nbsp; EDIT STATIONS &nbsp;●&nbsp; PODCAST STUDIO &nbsp;●&nbsp; KITCHEN SHOOT FLOOR &nbsp;●&nbsp; STREAM POD &nbsp;●&nbsp; T. NAGAR, CHENNAI &nbsp;●&nbsp; THE INTERNET GENERATION &nbsp;●&nbsp;
+    </span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     MANIFESTO
+══════════════════════════════════════════════════ -->
+<section style="background:var(--black);padding:120px 40px;">
+  <div style="max-width:1240px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:1fr 2fr;gap:80px;align-items:start;">
+      <div>
+        <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.2em;color:var(--red);margin-bottom:16px;">// WHY WE BUILT THIS</div>
+        <h2 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:40px;line-height:1.1;color:var(--white);">Not a café.<br>Not a club.<br>A workspace.</h2>
+      </div>
+      <div style="padding-top:36px;">
+        <p style="font-size:22px;line-height:1.6;color:var(--offwhite);font-weight:300;margin-bottom:24px;">
+          Chennai has places to hang. TigHQ is where you go when there's work to do.
+        </p>
+        <p style="font-size:17px;line-height:1.75;color:var(--muted);margin-bottom:20px;">
+          A hot desk when your living room isn't cutting it. An edit station when your laptop can't handle the render. A podcast studio you don't have to build. A kitchen shoot floor that's already lit. A stream pod that's ready to go live.
+        </p>
+        <p style="font-size:17px;line-height:1.75;color:var(--muted);">
+          Built by TIG — The Internet Generation — a creative production company in Chennai for over a decade. We made this for people like us.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     ABOUT TIG
+══════════════════════════════════════════════════ -->
+<section id="about" style="background:var(--surface);padding:100px 40px;border-top:1px solid var(--border);">
+  <div style="max-width:1240px;margin:0 auto;">
+    <div style="margin-bottom:60px;">
+      <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.2em;color:var(--red);margin-bottom:16px;">// ABOUT TIG</div>
+      <h2 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:50px;line-height:1.1;">
+        10 years of making things<br>on the internet<span style="color:var(--red);">.</span>
+      </h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
+      <div>
+        <p style="font-size:17px;line-height:1.75;color:var(--muted);margin-bottom:20px;">
+          The Internet Generation was founded in 2016. We started as a digital-first creative agency — making content, campaigns and experiences for brands that understood the web was where culture lived.
+        </p>
+        <p style="font-size:17px;line-height:1.75;color:var(--muted);margin-bottom:20px;">
+          A decade in, we've produced hundreds of projects — digital campaigns, food films, podcast series, live events. TIGOM, TigPods, Tigital. All under the same roof.
+        </p>
+        <p style="font-size:17px;line-height:1.75;color:var(--muted);">
+          TigHQ is what happens when you take that decade of infrastructure and open the door.
+        </p>
+      </div>
+      <!-- Equipment grid -->
+      <div>
+        <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.18em;color:var(--dim);margin-bottom:20px;text-transform:uppercase;">What's in the room →</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+          <div style="background:var(--card);border:1px solid var(--border);padding:16px 18px;border-radius:3px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:13px;color:var(--red);margin-bottom:4px;">CAMERA</div>
+            <div style="font-size:14px;color:var(--white);">Sony FX30</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">+ Sony A7 IV</div>
+          </div>
+          <div style="background:var(--card);border:1px solid var(--border);padding:16px 18px;border-radius:3px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:13px;color:var(--red);margin-bottom:4px;">EDITING</div>
+            <div style="font-size:14px;color:var(--white);">Ryzen 9 rigs</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">RTX 4070 each</div>
+          </div>
+          <div style="background:var(--card);border:1px solid var(--border);padding:16px 18px;border-radius:3px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:13px;color:var(--red);margin-bottom:4px;">AUDIO</div>
+            <div style="font-size:14px;color:var(--white);">Podcast setup</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">Mic + interface + acoustic</div>
+          </div>
+          <div style="background:var(--card);border:1px solid var(--border);padding:16px 18px;border-radius:3px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:13px;color:var(--red);margin-bottom:4px;">STREAM</div>
+            <div style="font-size:14px;color:var(--white);">Stream deck</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">Overlay pre-rigged</div>
+          </div>
+          <div style="background:var(--card);border:1px solid var(--border);padding:16px 18px;border-radius:3px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:13px;color:var(--red);margin-bottom:4px;">KITCHEN</div>
+            <div style="font-size:14px;color:var(--white);">Full kitchen set</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">Modular + overhead rig</div>
+          </div>
+          <div style="background:var(--card);border:1px solid var(--border);padding:16px 18px;border-radius:3px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:13px;color:var(--red);margin-bottom:4px;">INTERNET</div>
+            <div style="font-size:14px;color:var(--white);">High-speed fibre</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;">Dedicated upload</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     SPACES — HORIZONTAL SCROLL
+══════════════════════════════════════════════════ -->
+<section id="space" style="padding:0;background:var(--black);">
+
+  <!-- section header -->
+  <div style="max-width:1240px;margin:0 auto;padding:80px 40px 48px;">
+    <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.2em;color:var(--red);margin-bottom:16px;">// THE SPACES</div>
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;">
+      <h2 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:50px;line-height:1.1;">Everything you need<br>to do serious work.</h2>
+      <div style="display:flex;align-items:center;gap:12px;padding-bottom:6px;">
+        <button onclick="scrollProd(-1)" style="width:44px;height:44px;border-radius:3px;border:1px solid var(--border);background:transparent;color:#fff;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;" id="prod-prev">←</button>
+        <span id="prod-counter" style="font-family:'Jersey 15',monospace;font-size:14px;color:var(--muted);min-width:40px;text-align:center;">1 / 4</span>
+        <button onclick="scrollProd(1)"  style="width:44px;height:44px;border-radius:3px;border:1px solid var(--border);background:transparent;color:#fff;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;" id="prod-next">→</button>
+      </div>
+    </div>
+    <!-- dots -->
+    <div style="display:flex;gap:8px;margin-top:24px;">
+      <button class="prod-dot" onclick="goToProd(0)" style="height:4px;width:36px;background:var(--red);border:none;cursor:pointer;border-radius:2px;padding:0;transition:all .3s;"></button>
+      <button class="prod-dot" onclick="goToProd(1)" style="height:4px;width:36px;background:var(--border);border:none;cursor:pointer;border-radius:2px;padding:0;transition:all .3s;"></button>
+      <button class="prod-dot" onclick="goToProd(2)" style="height:4px;width:36px;background:var(--border);border:none;cursor:pointer;border-radius:2px;padding:0;transition:all .3s;"></button>
+      <button class="prod-dot" onclick="goToProd(3)" style="height:4px;width:36px;background:var(--border);border:none;cursor:pointer;border-radius:2px;padding:0;transition:all .3s;"></button>
+    </div>
+  </div>
+
+  <!-- scroll track -->
+  <div id="prod-track" style="display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-ms-overflow-style:none;">
+    <style>#prod-track::-webkit-scrollbar{display:none}</style>
+
+    <!-- SLIDE 1: THE FLOOR -->
+    <div style="min-width:100vw;scroll-snap-align:start;background:#F0EDE8;color:#0D0D0D;">
+      <div style="max-width:1240px;margin:0 auto;padding:60px 40px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:28px;">
+            <span style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.2em;background:#C62717;color:#fff;padding:4px 10px;border-radius:2px;">01</span>
+            <span style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.15em;color:#666;text-transform:uppercase;">The Floor</span>
+          </div>
+          <h3 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:52px;line-height:1.05;margin-bottom:20px;color:#0D0D0D;">Hot Desks</h3>
+          <p style="font-size:17px;line-height:1.7;color:#555;margin-bottom:32px;">
+            6 desks. High-speed internet. A proper chair. Good coffee machine. Everything a freelancer or remote worker needs to get through the day — without working from home.
+          </p>
+          <!-- pricing -->
+          <div style="border-top:2px solid #0D0D0D;padding-top:28px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.18em;color:#888;margin-bottom:16px;">À LA CARTE RATES</div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;">
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;color:#0D0D0D;">₹300</div>
+                <div style="font-size:12px;color:#888;margin-top:2px;">per hour</div>
+              </div>
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;color:#0D0D0D;">₹1,500</div>
+                <div style="font-size:12px;color:#888;margin-top:2px;">half day</div>
+              </div>
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;color:#0D0D0D;">₹2,500</div>
+                <div style="font-size:12px;color:#888;margin-top:2px;">full day</div>
+              </div>
+            </div>
+          </div>
+          <a href="#membership" style="display:inline-block;margin-top:28px;background:#110F0E;color:#fff;padding:13px 24px;border-radius:3px;font-family:'Jersey 15',monospace;font-size:14px;letter-spacing:.05em;">SEE MEMBERSHIP →</a>
+        </div>
+        <div style="aspect-ratio:5/6;border-radius:4px;overflow:hidden;border:1px solid var(--border);"><img src="images/space-hot-desks.jpg" alt="The TigHQ coworking floor with members at their desks" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: EDIT STATIONS -->
+    <div id="studios" style="min-width:100vw;scroll-snap-align:start;background:#110F0E;color:#fff;border-top:1px solid #2C2825;">
+      <div style="max-width:1240px;margin:0 auto;padding:60px 40px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+        <div style="aspect-ratio:5/6;border-radius:4px;overflow:hidden;border:1px solid var(--border);"><img src="images/space-edit-station.jpg" alt="An edit station with a TigVid screen and RGB keyboard" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:28px;">
+            <span style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.2em;background:#C62717;color:#fff;padding:4px 10px;border-radius:2px;">02</span>
+            <span style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.15em;color:#666;text-transform:uppercase;">The Room</span>
+          </div>
+          <h3 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:52px;line-height:1.05;margin-bottom:20px;">Edit Stations</h3>
+          <p style="font-size:17px;line-height:1.7;color:var(--muted);margin-bottom:32px;">
+            3 stations running Ryzen 9 + RTX 4070. Built for Reels editing, short-form video and light AI video work. Faster than your laptop. No rendering on your machine.
+          </p>
+          <div style="border-top:1px solid var(--border);padding-top:28px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.18em;color:var(--dim);margin-bottom:16px;">À LA CARTE RATES</div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;">
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;color:var(--amber);">₹300</div>
+                <div style="font-size:12px;color:var(--muted);margin-top:2px;">per hour</div>
+              </div>
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;color:var(--amber);">₹800</div>
+                <div style="font-size:12px;color:var(--muted);margin-top:2px;">3 hours</div>
+              </div>
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;color:var(--amber);">₹1,500</div>
+                <div style="font-size:12px;color:var(--muted);margin-top:2px;">full day</div>
+              </div>
+            </div>
+          </div>
+          <a href="#tour" style="display:inline-block;margin-top:28px;background:var(--red);color:#fff;padding:13px 24px;border-radius:3px;font-family:'Jersey 15',monospace;font-size:14px;letter-spacing:.05em;">BOOK STATION →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: PODCAST + KITCHEN -->
+    <div style="min-width:100vw;scroll-snap-align:start;background:var(--red);color:#fff;">
+      <div style="max-width:1240px;margin:0 auto;padding:60px 40px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:28px;">
+            <span style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.2em;background:#fff;color:#C62717;padding:4px 10px;border-radius:2px;">03</span>
+            <span style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.15em;color:rgba(255,255,255,.6);text-transform:uppercase;">The Room</span>
+          </div>
+          <h3 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:52px;line-height:1.05;margin-bottom:20px;">Podcast Studio<br>+ Kitchen Floor</h3>
+          <p style="font-size:17px;line-height:1.7;color:rgba(255,255,255,.75);margin-bottom:16px;">
+            One room. Two setups. The same space converts between a podcast recording studio and a food/product kitchen shoot floor.
+          </p>
+          <!-- overlap warning -->
+          <div style="background:rgba(0,0,0,.2);border-left:3px solid #fff;padding:14px 18px;border-radius:0 3px 3px 0;margin-bottom:28px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.12em;margin-bottom:4px;">⚠ SHARED SPACE</div>
+            <div style="font-size:13px;color:rgba(255,255,255,.75);">Podcast and Kitchen bookings cannot overlap. Check availability before booking.</div>
+          </div>
+          <div style="border-top:1px solid rgba(255,255,255,.2);padding-top:28px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.18em;color:rgba(255,255,255,.5);margin-bottom:16px;">À LA CARTE RATES</div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;">
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;">₹500</div>
+                <div style="font-size:12px;color:rgba(255,255,255,.6);margin-top:2px;">per hour</div>
+              </div>
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;">₹2,000</div>
+                <div style="font-size:12px;color:rgba(255,255,255,.6);margin-top:2px;">half day</div>
+              </div>
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;">₹3,500</div>
+                <div style="font-size:12px;color:rgba(255,255,255,.6);margin-top:2px;">full day</div>
+              </div>
+            </div>
+          </div>
+          <a href="#tour" style="display:inline-block;margin-top:28px;background:#fff;color:var(--red);padding:13px 24px;border-radius:3px;font-family:'Jersey 15',monospace;font-size:14px;letter-spacing:.05em;">CHECK AVAILABILITY →</a>
+        </div>
+        <div style="aspect-ratio:5/6;border-radius:4px;overflow:hidden;border:1px solid var(--border);"><img src="images/space-kitchen-studio.jpg" alt="The kitchen shoot floor with a yellow wall and island counter" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+      </div>
+    </div>
+
+    <!-- SLIDE 4: STREAM POD -->
+    <div style="min-width:100vw;scroll-snap-align:start;background:#1A1715;color:#fff;border-top:1px solid #2C2825;">
+      <div style="max-width:1240px;margin:0 auto;padding:60px 40px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+        <div style="aspect-ratio:5/6;border-radius:4px;overflow:hidden;border:1px solid var(--border);"><img src="images/space-stream-pod.jpg" alt="The stream pod desk with monitor and gaming setup" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:28px;">
+            <span style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.2em;background:#C62717;color:#fff;padding:4px 10px;border-radius:2px;">04</span>
+            <span style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.15em;color:rgba(255,255,255,.6);text-transform:uppercase;">The Room</span>
+          </div>
+          <h3 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:52px;line-height:1.05;margin-bottom:20px;">Stream Pod</h3>
+          <p style="font-size:17px;line-height:1.7;color:var(--muted);margin-bottom:32px;">
+            Pre-rigged for live streaming. Lighting, camera, stream deck, overlay. Sit down and go live. No setup. No teardown. The room is already a set.
+          </p>
+          <div style="border-top:1px solid rgba(255,255,255,.2);padding-top:28px;">
+            <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.18em;color:rgba(255,255,255,.5);margin-bottom:16px;">À LA CARTE RATES</div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;">
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;">₹400</div>
+                <div style="font-size:12px;color:rgba(255,255,255,.6);margin-top:2px;">per hour</div>
+              </div>
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;">₹1,500</div>
+                <div style="font-size:12px;color:rgba(255,255,255,.6);margin-top:2px;">3 hours</div>
+              </div>
+              <div>
+                <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;">₹2,500</div>
+                <div style="font-size:12px;color:rgba(255,255,255,.6);margin-top:2px;">full day</div>
+              </div>
+            </div>
+          </div>
+          <a href="#tour" style="display:inline-block;margin-top:28px;background:var(--red);color:#fff;padding:13px 24px;border-radius:3px;font-family:'Jersey 15',monospace;font-size:14px;letter-spacing:.05em;">BOOK THE POD →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     MEMBERSHIP
+══════════════════════════════════════════════════ -->
+<section id="membership" style="background:var(--black);padding:100px 40px;border-top:1px solid var(--border);">
+  <div style="max-width:1240px;margin:0 auto;">
+    <div style="margin-bottom:60px;">
+      <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.2em;color:var(--red);margin-bottom:16px;">// MEMBERSHIP</div>
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+        <h2 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:50px;line-height:1.1;">Pay less.<br>Show up more.</h2>
+        <p style="font-size:16px;color:var(--muted);max-width:400px;padding-bottom:8px;line-height:1.6;">Each space has its own membership. Pick the ones you'll actually use. All prices GST-exclusive.</p>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;">
+
+      <!-- TIG ONE -->
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:36px;position:relative;overflow:hidden;">
+        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--border);"></div>
+        <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.18em;color:var(--muted);margin-bottom:24px;">TIG ONE</div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
+          <span style="font-family:'Jersey 15',monospace;font-size:13px;text-decoration:line-through;color:var(--dim);">₹2,400</span>
+          <span style="font-family:'Jersey 15',monospace;font-size:11px;background:var(--red);color:#fff;padding:3px 8px;border-radius:2px;">À LA CARTE</span>
+        </div>
+        <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:52px;color:var(--white);margin-bottom:4px;">₹999</div>
+        <div style="font-size:13px;color:var(--muted);margin-bottom:32px;">per month</div>
+        <div style="border-top:1px solid var(--border);padding-top:24px;">
+          <div style="font-size:13px;color:var(--muted);margin-bottom:12px;font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.12em;">INCLUDES</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> 10 hrs hot desk / month</li>
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> 2 hr studio credit / month</li>
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> Member rates on extras</li>
+            <li style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:10px;"><span style="color:var(--dim);">—</span> No rollover</li>
+          </ul>
+        </div>
+        <a href="#tour" style="display:block;margin-top:28px;border:1px solid var(--border);color:var(--white);padding:12px;text-align:center;border-radius:3px;font-family:'Jersey 15',monospace;font-size:13px;letter-spacing:.05em;">GET STARTED</a>
+      </div>
+
+      <!-- TIG PRO -->
+      <div style="background:var(--surface);border:1px solid var(--red);border-radius:4px;padding:36px;position:relative;overflow:hidden;">
+        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--red);"></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
+          <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.18em;color:var(--red);">TIG PRO</div>
+          <span style="font-family:'Jersey 15',monospace;font-size:10px;background:var(--red);color:#fff;padding:3px 8px;border-radius:2px;">POPULAR</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
+          <span style="font-family:'Jersey 15',monospace;font-size:13px;text-decoration:line-through;color:var(--dim);">₹9,600</span>
+          <span style="font-family:'Jersey 15',monospace;font-size:11px;background:var(--red);color:#fff;padding:3px 8px;border-radius:2px;">À LA CARTE</span>
+        </div>
+        <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:52px;color:var(--amber);margin-bottom:4px;">₹2,499</div>
+        <div style="font-size:13px;color:var(--muted);margin-bottom:32px;">per month</div>
+        <div style="border-top:1px solid var(--border);padding-top:24px;">
+          <div style="font-size:13px;color:var(--muted);margin-bottom:12px;font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.12em;">INCLUDES</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> 40 hrs hot desk / month</li>
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> 8 hrs studio credit / month</li>
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> Priority booking</li>
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> 10% off à la carte</li>
+          </ul>
+        </div>
+        <a href="#tour" style="display:block;margin-top:28px;background:var(--red);color:#fff;padding:12px;text-align:center;border-radius:3px;font-family:'Jersey 15',monospace;font-size:13px;letter-spacing:.05em;">GET STARTED</a>
+      </div>
+
+      <!-- TIG STUDIO -->
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:36px;position:relative;overflow:hidden;">
+        <div style="position:absolute;top:0;left:0;right:0;height:3px;background:var(--border);"></div>
+        <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.18em;color:var(--muted);margin-bottom:24px;">TIG STUDIO</div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
+          <span style="font-family:'Jersey 15',monospace;font-size:13px;text-decoration:line-through;color:var(--dim);">₹24,000+</span>
+          <span style="font-family:'Jersey 15',monospace;font-size:11px;background:var(--red);color:#fff;padding:3px 8px;border-radius:2px;">À LA CARTE</span>
+        </div>
+        <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:52px;color:var(--amber);margin-bottom:4px;">₹5,999</div>
+        <div style="font-size:13px;color:var(--muted);margin-bottom:32px;">per month</div>
+        <div style="border-top:1px solid var(--border);padding-top:24px;">
+          <div style="font-size:13px;color:var(--muted);margin-bottom:12px;font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.12em;">INCLUDES</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> Unlimited hot desk</li>
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> 24 hrs studio credit / month</li>
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> Dedicated edit station slot</li>
+            <li style="font-size:14px;color:var(--white);display:flex;align-items:center;gap:10px;"><span style="color:var(--red);font-family:'Jersey 15',monospace;">✓</span> 20% off à la carte extras</li>
+          </ul>
+        </div>
+        <a href="#tour" style="display:block;margin-top:28px;border:1px solid var(--border);color:#fff;padding:12px;text-align:center;border-radius:3px;font-family:'Jersey 15',monospace;font-size:13px;letter-spacing:.05em;">GET STARTED</a>
+      </div>
+    </div>
+
+    <!-- savings note -->
+    <p style="text-align:center;font-size:13px;color:var(--dim);margin-top:24px;">All prices GST-exclusive. Memberships renew monthly — cancel anytime.</p>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     INSIDE TIGHQ (photo gallery)
+══════════════════════════════════════════════════ -->
+<section id="inside" style="background:var(--black);padding:100px 40px;border-top:1px solid var(--border);">
+  <div style="max-width:1240px;margin:0 auto;">
+    <div style="margin-bottom:52px;">
+      <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.2em;color:var(--red);margin-bottom:16px;">// INSIDE TIGHQ</div>
+      <h2 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:50px;line-height:1.1;">Come see it<span style="color:var(--red);">.</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;">
+      <figure style="margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--card);"><img src="images/inside-entrance.jpg" alt="Entrance with The Int Gen wall" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></figure>
+      <figure style="margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--card);"><img src="images/inside-coworking.jpg" alt="Coworking floor" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></figure>
+      <figure style="margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--card);"><img src="images/inside-edit-room.jpg" alt="Edit room" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></figure>
+      <figure style="margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--card);"><img src="images/inside-vanity.jpg" alt="Vanity mirror for creators" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></figure>
+      <figure style="margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--card);"><img src="images/inside-kitchen.jpg" alt="Kitchen shoot floor" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></figure>
+      <figure style="margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--card);"><img src="images/inside-gear-room.jpg" alt="Gear room with lights and mics" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></figure>
+      <figure style="margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--card);"><img src="images/inside-floor.jpg" alt="Members working on the floor" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></figure>
+      <figure style="margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:4px;border:1px solid var(--border);background:var(--card);"><img src="images/inside-tighq-desk.jpg" alt="TigHQ desk setup" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></figure>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     EVENTS
+══════════════════════════════════════════════════ -->
+<section style="background:var(--surface);padding:100px 40px;border-top:1px solid var(--border);">
+  <div style="max-width:1240px;margin:0 auto;">
+    <div style="margin-bottom:52px;">
+      <div style="font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.2em;color:var(--red);margin-bottom:16px;">// EVENTS AT TIGHQ</div>
+      <h2 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:50px;line-height:1.1;">The space runs hot<span style="color:var(--red);">.</span></h2>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:1px;border:1px solid var(--border);border-radius:4px;overflow:hidden;">
+      <!-- event row -->
+      <div style="background:var(--card);padding:28px 32px;display:flex;align-items:center;gap:32px;border-bottom:1px solid var(--border);">
+        <div style="font-family:'Jersey 15',monospace;font-size:11px;background:var(--red);color:#fff;padding:5px 12px;border-radius:2px;white-space:nowrap;">RECURRING</div>
+        <div style="flex:1;">
+          <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:20px;margin-bottom:4px;">TIGOM</div>
+          <div style="font-size:14px;color:var(--muted);">TIG's sundowner — fusion music × fusion food. Produced live at the space.</div>
+        </div>
+        <div style="font-size:13px;color:var(--dim);white-space:nowrap;font-family:'Jersey 15',monospace;">MONTHLY</div>
+      </div>
+      <div style="background:var(--card);padding:28px 32px;display:flex;align-items:center;gap:32px;border-bottom:1px solid var(--border);">
+        <div style="font-family:'Jersey 15',monospace;font-size:11px;background:var(--red);color:#fff;padding:5px 12px;border-radius:2px;white-space:nowrap;">RECURRING</div>
+        <div style="flex:1;">
+          <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:20px;margin-bottom:4px;">TIGMIX</div>
+          <div style="font-size:14px;color:var(--muted);">Live music sessions in the space. Intimate. Unannounced. RSVP only.</div>
+        </div>
+        <div style="font-size:13px;color:var(--dim);white-space:nowrap;font-family:'Jersey 15',monospace;">MONTHLY</div>
+      </div>
+      <div style="background:var(--card);padding:28px 32px;display:flex;align-items:center;gap:32px;">
+        <div style="font-family:'Jersey 15',monospace;font-size:11px;background:var(--card);border:1px solid var(--border);color:var(--muted);padding:5px 12px;border-radius:2px;white-space:nowrap;">OPEN CALL</div>
+        <div style="flex:1;">
+          <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:20px;margin-bottom:4px;">YOUR EVENT</div>
+          <div style="font-size:14px;color:var(--muted);">Book the space for workshops, screenings, product launches, pop-ups. The floor holds a room's worth of people.</div>
+        </div>
+        <a href="#tour" style="font-family:'Jersey 15',monospace;font-size:12px;border:1px solid var(--border);color:var(--white);padding:10px 18px;border-radius:3px;white-space:nowrap;letter-spacing:.06em;">ENQUIRE →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     CTA STRIP
+══════════════════════════════════════════════════ -->
+<section id="tour" style="background:var(--red);padding:100px 40px;">
+  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px;">
+    <div>
+      <h2 style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:60px;line-height:1.05;color:#fff;margin-bottom:16px;">
+        Best way to get it?<br>Walk in<span style="color:rgba(255,255,255,.4);">.</span>
+      </h2>
+      <p style="font-size:18px;color:rgba(255,255,255,.75);max-width:500px;line-height:1.6;">
+        27, Soundarajan Street, T. Nagar, Chennai 600017. We're here Monday to Saturday. Come see the space.
+      </p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-end;">
+      <a href="https://maps.google.com/?q=The+Internet+Generation,+Chennai" target="_blank" style="background:#fff;color:var(--red);padding:16px 32px;border-radius:3px;font-family:'Jersey 15',monospace;font-size:16px;letter-spacing:.05em;white-space:nowrap;">GET DIRECTIONS →</a>
+      <a href="mailto:hello@theintgen.com" style="border:1px solid rgba(255,255,255,.4);color:#fff;padding:16px 32px;border-radius:3px;font-family:'Jersey 15',monospace;font-size:16px;letter-spacing:.05em;white-space:nowrap;">EMAIL US</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
+<footer style="background:var(--black);border-top:1px solid var(--border);padding:60px 40px 40px;">
+  <div style="max-width:1240px;margin:0 auto;">
+
+    <!-- MAP -->
+    <div style="border-radius:4px;overflow:hidden;margin-bottom:52px;border:1px solid var(--border);">
+      <iframe
+        src="https://maps.google.com/maps?q=27+Soundarajan+Street,T+Nagar,Chennai+600017,Tamil+Nadu,India&output=embed&z=17"
+        width="100%" height="300"
+        style="display:block;border:0;filter:grayscale(100%) invert(85%) contrast(90%);"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <!-- footer grid -->
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px;">
+      <!-- brand col -->
+      <div>
+        <div style="font-family:'Anek Tamil',sans-serif;font-weight:700;font-size:28px;margin-bottom:12px;">
+          <span style="color:var(--red);">T</span><span style="color:var(--amber);">I</span><span style="color:var(--blue);">G</span><span style="color:var(--white);">HQ</span>
+        </div>
+        <p style="font-size:14px;color:var(--muted);line-height:1.65;max-width:280px;margin-bottom:16px;">
+          A co-working and content creation space from The Internet Generation. T. Nagar, Chennai.
+        </p>
+        <div style="font-size:13px;color:var(--dim);">27, Soundarajan Street<br>T. Nagar, Chennai 600017</div>
+      </div>
+      <!-- links -->
+      <div>
+        <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.18em;color:var(--dim);margin-bottom:16px;text-transform:uppercase;">Space</div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:var(--muted);">
+          <a href="#space" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">The Floor</a>
+          <a href="#studios" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">Edit Stations</a>
+          <a href="#studios" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">Podcast Studio</a>
+          <a href="#studios" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">Stream Pod</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.18em;color:var(--dim);margin-bottom:16px;text-transform:uppercase;">TIG</div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:var(--muted);">
+          <a href="https://theintgen.com" target="_blank" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">theintgen.com</a>
+          <a href="https://theintgen.com/tigabites" target="_blank" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">Tigabites</a>
+          <a href="#" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">TigGigs</a>
+          <a href="#" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">TIGOM</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-family:'Jersey 15',monospace;font-size:11px;letter-spacing:.18em;color:var(--dim);margin-bottom:16px;text-transform:uppercase;">Contact</div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:var(--muted);">
+          <a href="mailto:hello@theintgen.com" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">hello@theintgen.com</a>
+          <a href="#tour" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">Book a tour</a>
+          <a href="#" style="transition:color .15s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#888'">Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- bottom bar -->
+    <div style="border-top:1px solid var(--border);padding-top:24px;display:flex;align-items:center;justify-content:space-between;">
+      <div style="font-size:13px;color:var(--dim);">© 2026 The Internet Generation. All rights reserved.</div>
+      <div style="display:flex;gap:6px;">
+        <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);"></span>
+        <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amber);"></span>
+        <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);"></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  const track = document.getElementById('prod-track');
+  const dots   = document.querySelectorAll('.prod-dot');
+  const counter = document.getElementById('prod-counter');
+  let current = 0, paused = false, autoTimer;
+
+  const RED    = '#C62717';
+  const AMBER  = '#EA9111';
+  const BLUE   = '#0D72B7';
+  const DIM    = '#2C2825';
+  const dotColors = [RED, RED, RED, RED];
+
+  function updateUI(){
+    dots.forEach((d,i) => {
+      d.style.background = i === current ? dotColors[i] : DIM;
+      d.style.width = i === current ? '52px' : '36px';
+    });
+    counter.textContent = (current+1) + ' / 4';
+    document.getElementById('prod-prev').style.opacity = current === 0 ? '.3' : '1';
+    document.getElementById('prod-next').style.opacity = current === 3 ? '.3' : '1';
+  }
+
+  function goToProd(n){
+    current = Math.max(0, Math.min(3, n));
+    track.scrollTo({ left: track.clientWidth * current, behavior:'smooth' });
+    updateUI();
+  }
+
+  function scrollProd(dir){ goToProd(current + dir); }
+
+  track.addEventListener('scroll', () => {
+    const idx = Math.round(track.scrollLeft / Math.max(track.clientWidth, 1));
+    if(idx !== current && idx >= 0 && idx <= 3){ current = idx; updateUI(); }
+  }, { passive:true });
+
+  track.addEventListener('mouseenter', () => { paused = true; });
+  track.addEventListener('mouseleave', () => { paused = false; });
+
+  autoTimer = setInterval(() => {
+    if(!paused && current < 3) goToProd(current + 1);
+    else if(!paused && current === 3) goToProd(0);
+  }, 5500);
+
+  window.scrollProd = scrollProd;
+  window.goToProd   = goToProd;
+  updateUI();
+})();
+</script>
+
+</body>
+</html>
