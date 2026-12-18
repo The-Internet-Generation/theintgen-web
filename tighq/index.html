@@ -234,6 +234,53 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
   .kit{grid-template-columns:1fr}
   .rates b{font-size:22px}
 }
+/* BOOKING SHEET */
+.bk{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;background:rgba(17,15,14,.6);padding:20px}
+.bk.open{display:flex}
+.bk-card{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;width:100%;max-width:560px;max-height:calc(100vh - 40px);overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.bk-head{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--border);z-index:1}
+.bk-head h4{font-size:24px;font-weight:700;letter-spacing:-.5px}
+.bk-x{width:38px;height:38px;border-radius:4px;border:1px solid var(--border);background:var(--card);cursor:pointer;font-size:16px}
+.bk-body{padding:6px 22px 22px}
+.bk-step{padding:16px 0;border-bottom:1px dashed var(--border)}
+.bk-step:last-child{border-bottom:0}
+.bk-lbl{font-family:'Jersey 15',monospace;font-size:13px;letter-spacing:.18em;color:var(--dim);margin-bottom:10px;text-transform:uppercase}
+.bk-chips{display:flex;flex-wrap:wrap;gap:8px}
+.bk-chip{border:1px solid var(--border);background:var(--card);border-radius:4px;padding:9px 13px;font-size:15px;cursor:pointer;line-height:1.2;text-align:left}
+.bk-chip small{display:block;font-size:12px;color:var(--muted)}
+.bk-chip:hover:not(:disabled){border-color:var(--text)}
+.bk-chip.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.bk-chip.on small{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.bk-chip:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.bk-dates{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.bk-dates .bk-chip{flex:0 0 auto;text-align:center;min-width:62px}
+.bk-times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bk-times .bk-chip{text-align:center}
+.bk-hint{font-size:13px;color:var(--muted);margin-top:8px}
+.bk-field{display:block;margin-bottom:10px}
+.bk-field span{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+.bk-field input{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--border);border-radius:4px;background:var(--card);color:var(--text)}
+.bk-field input:focus{outline:2px solid var(--red);outline-offset:-1px}
+.bk-sum{background:var(--surface);border-radius:6px;padding:14px 16px;font-size:15px}
+.bk-sum .ln{display:flex;justify-content:space-between;padding:3px 0;color:var(--muted)}
+.bk-sum .tot{color:var(--text);font-weight:700;font-size:19px;border-top:1px solid var(--border);margin-top:6px;padding-top:8px}
+.bk-pay{width:100%;justify-content:center;margin-top:14px;font-size:18px;padding:16px}
+.bk-pay:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.bk-msg{margin-top:12px;font-size:14px;padding:10px 12px;border-radius:4px;background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--text);display:none}
+.bk-msg.show{display:block}
+.bk-msg a{text-decoration:underline}
+.bk-done{text-align:center;padding:30px 10px}
+.bk-done .big{font-size:44px;margin-bottom:6px}
+.bk-done h5{font-size:26px;letter-spacing:-.5px;margin-bottom:10px}
+.bk-done dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;text-align:left;max-width:340px;margin:18px auto;font-size:15px}
+.bk-done dt{color:var(--muted)}
+.bk-test{font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.14em;color:var(--amber);margin-left:8px}
+@media(max-width:640px){
+  .bk{padding:0;align-items:flex-end}
+  .bk-card{max-height:92vh;border-radius:12px 12px 0 0}
+  .bk-times{grid-template-columns:repeat(3,1fr)}
+}
+
 </style>
 </head>
 <body>
@@ -348,15 +395,8 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
       <p class="lead">A two-chair video podcast set with broadcast mics, a four-track recorder, studio headphones and lights already dialled in. Bring your guest and your questions. Walk out with the episode.</p>
       <div class="pod-kit"><span>AT2040 mics</span><span>PodTrak P4next</span><span>ATH-M20x headphones</span><span>Simpex 200W lights</span><span>Godox softboxes</span><span>Sony FE 50mm F1.8</span></div>
       <div class="note"><strong>⚠ SHARED ROOM</strong>The podcast set and the kitchen studio share a floor, so the two can't be booked at the same time.</div>
-      <div class="rates">
-        <div class="lbl">À LA CARTE RATES</div>
-        <div class="row">
-          <div><b>₹500</b><small>per hour</small></div>
-          <div><b>₹2,000</b><small>half day</small></div>
-          <div><b>₹3,500</b><small>full day</small></div>
-        </div>
-      </div>
-      <a class="btn btn-red btn-wa" data-wa="Hi! I'd like to book the Podcast Studio at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK THE STUDIO</a>
+      <div class="rates"><div class="lbl">RATES · + GST</div><div class="row"><div><b>₹1,000</b><small>2 hrs</small></div><div><b>₹2,000</b><small>half day · 4 hrs</small></div><div><b>₹3,500</b><small>full day · 8 hrs</small></div></div></div>
+      <button type="button" class="btn btn-red" data-book="studio" data-mode="podcast">BOOK THE STUDIO →</button>
     </div>
   </div>
 </section>
@@ -403,8 +443,8 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
       <h3>Hot Desks<span class="dot">.</span></h3>
       <p class="lead">Six open desks with fibre, power at every seat and the quiet hum of other people getting things done. Turn up, plug in, ship it.</p>
       
-      <div class="rates"><div class="lbl">À LA CARTE RATES</div><div class="row"><div><b>₹300</b><small>per hour</small></div><div><b>₹1,500</b><small>half day</small></div><div><b>₹2,500</b><small>full day</small></div></div></div>
-      <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book a hot desk at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK A DESK</a>
+      <div class="rates"><div class="lbl">RATES · + GST</div><div class="row"><div><b>₹600</b><small>2 hrs</small></div><div><b>₹1,500</b><small>half day · 4 hrs</small></div><div><b>₹2,500</b><small>full day · 8 hrs</small></div></div></div>
+      <button type="button" class="btn btn-red" data-book="desk">BOOK A DESK →</button>
     </div>
   </div>
 </section>
@@ -430,8 +470,8 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
       <h3>Edit Stations<span class="dot">.</span></h3>
       <p class="lead">High-spec rigs pre-loaded with the editing suite, colour tools and AI plug-ins. Sit down with a drive full of footage, walk out with a cut.</p>
       
-      <div class="rates"><div class="lbl">À LA CARTE RATES</div><div class="row"><div><b>₹300</b><small>per hour</small></div><div><b>₹800</b><small>3 hours</small></div><div><b>₹1,500</b><small>full day</small></div></div></div>
-      <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book an edit station at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK A STATION</a>
+      <div class="rates"><div class="lbl">RATES · + GST</div><div class="row"><div><b>₹600</b><small>2 hrs</small></div><div><b>₹1,000</b><small>half day · 4 hrs</small></div><div><b>₹1,500</b><small>full day · 8 hrs</small></div></div></div>
+      <button type="button" class="btn btn-red" data-book="edit">BOOK A STATION →</button>
     </div>
   </div>
 </section>
@@ -458,8 +498,8 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
       <h3>Kitchen Studio<span class="dot">.</span></h3>
       <p class="lead">A bright yellow shoot kitchen with an island counter, induction, overhead light and props on the shelves. Built for recipe reels, product shots and brand cook-offs.</p>
       <div class="note"><strong>⚠ SHARED ROOM</strong>The kitchen and the podcast set share a floor, so the two can't be booked at the same time.</div>
-      <div class="rates"><div class="lbl">À LA CARTE RATES</div><div class="row"><div><b>₹500</b><small>per hour</small></div><div><b>₹2,000</b><small>half day</small></div><div><b>₹3,500</b><small>full day</small></div></div></div>
-      <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book the Kitchen Studio at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK THE KITCHEN</a>
+      <div class="rates"><div class="lbl">RATES · + GST</div><div class="row"><div><b>₹1,000</b><small>2 hrs</small></div><div><b>₹2,000</b><small>half day · 4 hrs</small></div><div><b>₹3,500</b><small>full day · 8 hrs</small></div></div></div>
+      <button type="button" class="btn btn-red" data-book="studio" data-mode="kitchen">BOOK THE KITCHEN →</button>
     </div>
   </div>
 </section>
@@ -485,8 +525,8 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
       <h3>Stream Pod<span class="dot">.</span></h3>
       <p class="lead">Ring light, softbox, a gaming rig, a mic and a "do not disturb" sign that means it. Go live without turning your bedroom into a studio.</p>
       
-      <div class="rates"><div class="lbl">À LA CARTE RATES</div><div class="row"><div><b>₹400</b><small>per hour</small></div><div><b>₹1,500</b><small>3 hours</small></div><div><b>₹2,500</b><small>full day</small></div></div></div>
-      <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book the Stream Pod at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK THE POD</a>
+      <div class="rates"><div class="lbl">RATES · + GST</div><div class="row"><div><b>₹800</b><small>2 hrs</small></div><div><b>₹1,500</b><small>half day · 4 hrs</small></div><div><b>₹2,500</b><small>full day · 8 hrs</small></div></div></div>
+      <button type="button" class="btn btn-red" data-book="pod">BOOK THE POD →</button>
     </div>
   </div>
 </section>
@@ -507,10 +547,10 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
     <div>
       <div class="tagrow"><span class="num">05</span><span class="kind">Makeup Room</span></div>
       <h3>Makeup Room<span class="dot">.</span></h3>
-      <p class="lead">A Hollywood-lit vanity mirror and a counter for kits, so talent walks onto set camera-ready.</p>
+      <p class="lead">A Hollywood-lit vanity mirror and a counter for kits, so talent walks onto set camera-ready. It's shared by every room at TigHQ, free with any booking.</p>
       
-      <div class="rates"><div class="lbl">PRICING</div><div class="row"><div><b>Ask us</b><small>add it to any booking</small></div></div></div>
-      <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to know more about the Makeup Room at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> ASK ABOUT IT</a>
+      <div class="rates"><div class="lbl">PRICING</div><div class="row"><div><b>Included</b><small>shared by every room. Book any space and it's yours to use</small></div></div></div>
+      <button type="button" class="btn btn-red" data-book="">BOOK A SPACE →</button>
     </div>
   </div>
 </section>
@@ -535,7 +575,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
       <p class="lead">Open sky, a red floor, a graffiti wall and a covered lounge. Outdoor shoots, sundowners and the occasional TIGOM.</p>
       
       <div class="rates"><div class="lbl">PRICING</div><div class="row"><div><b>On request</b><small>shoots and events</small></div></div></div>
-      <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to know about shooting or hosting an event on the TigHQ terrace." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> ENQUIRE</a>
+      <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;m looking to rent the TigHQ terrace for an event of [number of guests] people, on [date], for [purpose]." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> ENQUIRE</a>
     </div>
   </div>
 </section>
@@ -764,6 +804,164 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
   lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
   document.addEventListener('keydown',function(e){ if(!lb.classList.contains('open'))return; if(e.key==='Escape')close(); if(e.key==='ArrowLeft')show(k-1); if(e.key==='ArrowRight')show(k+1); });
 })();
+</script>
+<div class="bk" id="bk" role="dialog" aria-modal="true" aria-labelledby="bkTitle">
+  <div class="bk-card">
+    <div class="bk-head"><h4 id="bkTitle">Book TigHQ<span class="dot">.</span></h4><button class="bk-x" type="button" aria-label="Close">✕</button></div>
+    <div class="bk-body" id="bkForm">
+      <div class="bk-step"><div class="bk-lbl">1 · Space</div><div class="bk-chips" id="bkSpace"></div><div class="bk-hint" id="bkSpaceHint"></div></div>
+      <div class="bk-step"><div class="bk-lbl">2 · Date</div><div class="bk-dates" id="bkDates"></div></div>
+      <div class="bk-step"><div class="bk-lbl">3 · How long</div><div class="bk-chips" id="bkDur"></div></div>
+      <div class="bk-step"><div class="bk-lbl">4 · Start time</div><div class="bk-times" id="bkTimes"></div><div class="bk-hint" id="bkTimeHint">Open 10 AM – 10 PM.</div></div>
+      <div class="bk-step"><div class="bk-lbl">5 · Your details</div>
+        <label class="bk-field"><span>Name</span><input id="bkName" autocomplete="name" maxlength="80"></label>
+        <label class="bk-field"><span>Phone (WhatsApp)</span><input id="bkPhone" type="tel" autocomplete="tel" inputmode="tel" maxlength="15" placeholder="98765 43210"></label>
+        <label class="bk-field"><span>Email (optional, for the receipt)</span><input id="bkEmail" type="email" autocomplete="email" maxlength="120"></label>
+      </div>
+      <div class="bk-step">
+        <div class="bk-sum" id="bkSum"><div class="ln"><span>Pick a space, date and time</span><span></span></div></div>
+        <button class="btn btn-red bk-pay" id="bkPay" type="button" disabled>PAY &amp; BOOK</button>
+        <div class="bk-msg" id="bkMsg" role="alert"></div>
+      </div>
+    </div>
+    <div class="bk-body bk-done" id="bkDone" hidden></div>
+  </div>
+</div>
+
+<script>
+// TigHQ booking sheet -> /tighq/api/* (Cloudflare Pages Function) -> Supabase + Razorpay Checkout
+(function(){
+  var API='/tighq/api/', WA='919940237330', GST=0.18;
+  var SPACES=[
+    {id:'podcast', type:'studio', mode:'podcast', name:'Podcast Studio'},
+    {id:'kitchen', type:'studio', mode:'kitchen', name:'Kitchen Studio'},
+    {id:'desk', type:'desk', name:'Hot Desk', note:'6 seats'},
+    {id:'edit', type:'edit', name:'Edit Station', note:'3 stations'},
+    {id:'pod', type:'pod', name:'Stream Pod'}
+  ];
+  var DURS=[{h:2,name:'2 hrs',sub:'creator slot'},{h:4,name:'Half day',sub:'4 hrs'},{h:8,name:'Full day',sub:'8 hrs'}];
+  var $=function(id){return document.getElementById(id)};
+  var bk=$('bk'), st={space:null,date:null,hours:2,start:null,slots:[],holdId:null}, reqNo=0;
+
+  function istToday(){ return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata'}).format(new Date()); }
+  function addDays(iso,n){ var d=new Date(iso+'T00:00:00Z'); d.setUTCDate(d.getUTCDate()+n); return d.toISOString().slice(0,10); }
+  function fmtH(h){ return (h%12||12)+(h<12?' AM':' PM'); }
+  function inr(paise){ return '₹'+Math.round(paise/100).toLocaleString('en-IN'); }
+  function dayLabel(iso){ var d=new Date(iso+'T00:00:00Z'); return {w:d.toLocaleDateString('en-IN',{weekday:'short',timeZone:'UTC'}), n:d.getUTCDate()+' '+d.toLocaleDateString('en-IN',{month:'short',timeZone:'UTC'})}; }
+  function esc(t){ var d=document.createElement('div'); d.textContent=t; return d.innerHTML; }
+  function chip(html,on,dis,fn){ var b=document.createElement('button'); b.type='button'; b.className='bk-chip'+(on?' on':''); b.innerHTML=html; b.disabled=!!dis; b.onclick=fn; return b; }
+  function space(){ return SPACES.filter(function(s){return s.id===st.space})[0]; }
+  function slot(h,hrs){ return st.slots.filter(function(s){return s.start_hour===h&&s.hours===(hrs||st.hours)})[0]; }
+  function msg(html){ var m=$('bkMsg'); m.innerHTML=html||''; m.classList.toggle('show',!!html); }
+  function waLink(text){ return 'https://wa.me/'+WA+'?text='+encodeURIComponent(text); }
+
+  function renderSpaces(){
+    var w=$('bkSpace'); w.innerHTML='';
+    SPACES.forEach(function(s){ w.appendChild(chip(esc(s.name)+(s.note?'<small>'+s.note+'</small>':''), st.space===s.id, false, function(){ st.space=s.id; st.start=null; renderSpaces(); load(); })); });
+    $('bkSpaceHint').textContent = st.space==='podcast'||st.space==='kitchen' ? 'Podcast and kitchen studio share one room. Booking one blocks the other. The makeup room is free with every booking.' : 'The makeup room is free with every booking.';
+  }
+  function renderDates(){
+    var w=$('bkDates'), t=istToday(); w.innerHTML='';
+    for(var i=0;i<21;i++){ (function(iso,i){ var l=dayLabel(iso);
+      w.appendChild(chip((i===0?'Today':i===1?'Tmrw':l.w)+'<small>'+l.n+'</small>', st.date===iso, false, function(){ st.date=iso; st.start=null; renderDates(); load(); }));
+    })(addDays(t,i),i); }
+  }
+  function renderDurs(){
+    var w=$('bkDur'); w.innerHTML='';
+    DURS.forEach(function(d){ var any=st.slots.filter(function(s){return s.hours===d.h})[0];
+      w.appendChild(chip(d.name+'<small>'+d.sub+(any?' · ₹'+any.rate.toLocaleString('en-IN'):'')+'</small>', st.hours===d.h, false, function(){ st.hours=d.h; st.start=null; renderDurs(); renderTimes(); }));
+    });
+  }
+  function renderTimes(){
+    var w=$('bkTimes'); w.innerHTML='';
+    if(!st.space){ $('bkTimeHint').textContent='Pick a space first.'; return summary(); }
+    var list=st.slots.filter(function(s){return s.hours===st.hours});
+    if(!list.length){ $('bkTimeHint').textContent= st.loading?'Checking availability…':'No start times left for this length today. Try another date or a shorter slot.'; return summary(); }
+    list.forEach(function(s){ var multi=space().type==='desk'||space().type==='edit';
+      var sub = s.free_units===0 ? 'full' : (multi ? s.free_units+' free' : 'to '+fmtH(s.start_hour+s.hours));
+      w.appendChild(chip(fmtH(s.start_hour)+'<small>'+sub+'</small>', st.start===s.start_hour, s.free_units===0, function(){ st.start=s.start_hour; renderTimes(); }));
+    });
+    $('bkTimeHint').textContent='Open 10 AM – 10 PM. Times shown in IST.';
+    summary();
+  }
+  function summary(){
+    var s=st.space&&st.start!=null&&slot(st.start), box=$('bkSum');
+    if(!s){ box.innerHTML='<div class="ln"><span>Pick a space, date and time</span><span></span></div>'; $('bkPay').disabled=true; $('bkPay').textContent='PAY & BOOK'; return; }
+    var base=s.rate*100, gst=Math.round(base*GST), l=dayLabel(st.date);
+    box.innerHTML='<div class="ln"><span>'+esc(space().name)+' · '+l.w+' '+l.n+', '+fmtH(s.start_hour)+'–'+fmtH(s.start_hour+s.hours)+'</span><span>'+inr(base)+'</span></div>'+
+      '<div class="ln"><span>GST 18%</span><span>'+inr(gst)+'</span></div>'+
+      '<div class="ln tot"><span>Total</span><span>'+inr(base+gst)+'</span></div>';
+    $('bkPay').disabled=false; $('bkPay').textContent='PAY '+inr(base+gst)+' & BOOK';
+  }
+  function load(){
+    renderDurs(); renderTimes();
+    if(!st.space||!st.date) return;
+    var my=++reqNo; st.loading=true; st.slots=[]; renderTimes();
+    fetch(API+'availability?type='+space().type+'&date='+st.date).then(function(r){return r.json()}).then(function(d){
+      if(my!==reqNo) return; st.loading=false; st.slots=d.slots||[];
+      if(st.start!=null && (!slot(st.start)||slot(st.start).free_units===0)) st.start=null;
+      renderDurs(); renderTimes();
+    }).catch(function(){ if(my!==reqNo) return; st.loading=false; msg('Couldn\'t load availability. Check your connection and try again.'); renderTimes(); });
+  }
+
+  function loadRzp(){ return new Promise(function(res,rej){ if(window.Razorpay) return res();
+    var s=document.createElement('script'); s.src='https://checkout.razorpay.com/v1/checkout.js'; s.onload=res; s.onerror=rej; document.head.appendChild(s); }); }
+  function post(path,body){ return fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){ return r.json().then(function(d){ d._status=r.status; return d; }); }); }
+
+  function pay(){
+    msg(''); var name=$('bkName').value.trim(), phone=$('bkPhone').value.replace(/[^\d+]/g,''), email=$('bkEmail').value.trim();
+    if(name.length<2){ $('bkName').focus(); return msg('Add your name.'); }
+    if(!/^\+?\d{10,13}$/.test(phone)){ $('bkPhone').focus(); return msg('Add a valid 10-digit phone number.'); }
+    var sp=space(), s=slot(st.start), btn=$('bkPay'); btn.disabled=true; btn.textContent='HOLDING YOUR SLOT…';
+    var l=dayLabel(st.date), human=sp.name+' on '+l.w+' '+l.n+', '+fmtH(s.start_hour)+'–'+fmtH(s.start_hour+s.hours);
+    post('hold',{type:sp.type,mode:sp.mode||null,date:st.date,start:st.start,hours:st.hours,name:name,phone:phone,email:email}).then(function(h){
+      if(h._status===503 && h.error==='PAYMENTS_OFF'){ summary(); return msg('Online payment is being set up. <a target="_blank" rel="noopener" href="'+waLink('Hi! I\'d like to book the '+human+'. Name: '+name)+'">Send this booking on WhatsApp</a> and we\'ll confirm it.'); }
+      if(!h.razorpay){ summary(); if(h.error==='SLOT_TAKEN') load(); return msg(esc(h.message||'Something went wrong. Please try again.')); }
+      st.holdId=h.booking_id;
+      return loadRzp().then(function(){
+        var paid=false;
+        var rz=new Razorpay({
+          key:h.razorpay.key_id, order_id:h.razorpay.order_id, amount:h.razorpay.amount, currency:h.razorpay.currency,
+          name:'TigHQ', description:human, prefill:{name:name,contact:phone,email:email}, theme:{color:'#C62717'},
+          handler:function(resp){ paid=true; btn.textContent='CONFIRMING…';
+            post('verify',resp).then(function(v){ if(v.booking) done(v.booking,name); else { msg(esc(v.message||'Payment received, but we couldn\'t confirm it. We\'ll call you shortly.')); summary(); } })
+              .catch(function(){ msg('Payment received. Confirmation is taking a moment. We\'ll WhatsApp you.'); });
+          },
+          modal:{ ondismiss:function(){ if(paid) return; post('release',{booking_id:st.holdId}); st.holdId=null; summary(); msg('Payment cancelled. Your slot was released.'); load(); } }
+        });
+        rz.on('payment.failed',function(r){ msg(esc((r.error&&r.error.description)||'Payment failed.')+' You can retry in the payment window.'); });
+        rz.open();
+      });
+    }).catch(function(){ summary(); msg('Couldn\'t reach the server. Please try again.'); });
+  }
+
+  function done(b,name){
+    var s=new Date(b.starts_at), e=new Date(b.ends_at), o={timeZone:'Asia/Kolkata'};
+    var when=s.toLocaleDateString('en-IN',Object.assign({weekday:'short',day:'numeric',month:'short'},o))+', '+s.toLocaleTimeString('en-IN',Object.assign({hour:'numeric',minute:'2-digit'},o))+' – '+e.toLocaleTimeString('en-IN',Object.assign({hour:'numeric',minute:'2-digit'},o));
+    var what=b.mode?(b.mode==='podcast'?'Podcast Studio':'Kitchen Studio'):b.unit_label;
+    $('bkForm').hidden=true; var d=$('bkDone'); d.hidden=false;
+    d.innerHTML='<div class="big">✓</div><h5>You\'re booked, '+esc(name.split(' ')[0])+'.</h5><p class="lead" style="font-size:15px">See you at 27 Soundarajan Street, T. Nagar.</p>'+
+      '<dl><dt>Space</dt><dd>'+esc(what)+'</dd><dt>When</dt><dd>'+esc(when)+'</dd><dt>Paid</dt><dd>'+inr(b.total_paise)+' incl. GST</dd><dt>Ref</dt><dd>'+esc(String(b.booking_id).slice(0,8).toUpperCase())+'</dd></dl>'+
+      '<a class="btn btn-ghost" target="_blank" rel="noopener" href="'+waLink('Hi! I just booked '+what+' for '+when+'. Ref '+String(b.booking_id).slice(0,8).toUpperCase())+'">MESSAGE US ON WHATSAPP</a>';
+  }
+
+  function open(type,mode){
+    var pick=SPACES.filter(function(s){ return s.type===type && (!mode||s.mode===mode); })[0];
+    st.space=pick?pick.id:null; st.date=st.date||istToday(); st.start=null; msg('');
+    $('bkForm').hidden=false; $('bkDone').hidden=true;
+    renderSpaces(); renderDates(); load();
+    bk.classList.add('open'); document.body.style.overflow='hidden';
+    setTimeout(function(){ bk.querySelector('.bk-x').focus(); },30);
+  }
+  function close(){ bk.classList.remove('open'); document.body.style.overflow=''; }
+  bk.querySelector('.bk-x').onclick=close;
+  bk.addEventListener('click',function(e){ if(e.target===bk) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&bk.classList.contains('open')) close(); });
+  $('bkPay').onclick=pay;
+  document.querySelectorAll('[data-book]').forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault(); open(b.getAttribute('data-book'),b.getAttribute('data-mode')); }); });
+  if(location.hash==='#book') open('');
+})();
+
 </script>
 </body>
 </html>
