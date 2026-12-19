@@ -1,34 +1,448 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Tigom — Coming Soon</title>
-<link rel="icon" type="image/png" href="/public/assets/logo-theintgen.png"/>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIGOM — Chennai's indie open mic · TIGOM 45 on 19 Dec</title>
+<meta name="description" content="TIGOM is Chennai's non-profit open mic for indie artists, by The Internet Generation. 45 editions since March 2019. Book TIGOM 45, Sat 19 Dec 2026.">
+<link rel="canonical" href="https://theintgen.com/tigom/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TIGOM 45 · Christmas Edition · Sat 19 Dec 2026">
+<meta property="og:description" content="TIGOM is Chennai's non-profit open mic for indie artists, by The Internet Generation. 45 editions since March 2019. Book TIGOM 45, Sat 19 Dec 2026.">
+<meta property="og:url" content="https://theintgen.com/tigom/">
+<meta property="og:image" content="https://theintgen.com/tigom/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<meta name="theme-color" content="#17120E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --navy:#1A0A3C; --yellow:#FFD600; --crimson:#9B1C3A; --white:#FFFFFF; }
-  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'DM Sans',sans-serif;background:var(--crimson);color:var(--white);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;}
-  .site-nav{position:fixed;top:0;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:rgba(155,28,58,0.7);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.1);z-index:100;}
-  .site-nav .site-logo{font-family:'Syne',sans-serif;font-size:18px;font-weight:800;color:var(--white);text-decoration:none;letter-spacing:-0.5px;}
-  .site-nav .tig-logo{font-family:'Syne',sans-serif;font-size:13px;font-weight:700;color:var(--white);text-decoration:none;opacity:0.5;transition:opacity 0.2s;letter-spacing:-0.3px;}
-  .site-nav .tig-logo:hover{opacity:1;}
-  .eyebrow{font-family:'Syne',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.25em;text-transform:uppercase;color:var(--yellow);margin-bottom:1.5rem;}
-  h1{font-family:'Syne',sans-serif;font-size:clamp(3rem,10vw,7rem);font-weight:800;line-height:0.95;letter-spacing:-0.03em;margin-bottom:1.5rem;}
-  p{font-size:1rem;font-weight:300;color:rgba(255,255,255,0.65);max-width:400px;line-height:1.7;margin-bottom:2.5rem;}
-  a{display:inline-block;padding:10px 22px;border:1px solid rgba(255,255,255,0.3);color:rgba(255,255,255,0.7);font-family:'Syne',sans-serif;font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;border-radius:8px;transition:border-color 0.2s,color 0.2s;}
-  a:hover{border-color:var(--yellow);color:var(--yellow);}
+body{margin:0;background:#8B3A1F}
+a{color:#F9F8E1}a:hover{color:#FFF100}
+.dots{background-image:radial-gradient(rgba(249,248,225,.10) 1.2px,transparent 1.4px);background-size:22px 22px}
+.btn{transition:transform .15s ease}.btn:hover{transform:translate(-2px,-2px)}
+.sticker{filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
+.edcard{transition:transform .15s ease}.edcard:hover{transform:translateY(-3px) rotate(-1deg)}
+@media (max-width:860px){.two{flex-direction:column}.hide-sm{display:none}}
+@media (prefers-reduced-motion:reduce){.btn,.edcard{transition:none}}
+</style>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+.edcard{padding:0;cursor:pointer;font:inherit;color:#17120E;background:#F9F8E1;border-radius:14px;overflow:hidden;border:2px solid #17120E;box-shadow:4px 4px 0 #17120E}
+.edcard[aria-pressed="true"]{border:3px solid #FFF100;box-shadow:0 0 0 3px #17120E}
+@media (max-width:860px){nav>div{gap:14px!important;font-size:14px!important}section{padding-left:18px!important;padding-right:18px!important}}
 </style>
 </head>
 <body>
-  <nav class="site-nav">
-    <a href="/tigom/" class="site-logo">TigOM.</a>
-    <a href="https://theintgen.com" target="_blank" class="tig-logo">TIG.</a>
-  </nav>
-  <p class="eyebrow">The Internet Generation</p>
-  <h1>Tigom</h1>
-  <p>Chennai's original open mic. 42+ editions and counting. Homepage coming soon.</p>
-  <a href="/">← Back to TIG</a>
+<div class="dots" style="min-height: 100vh; background-color: #8B3A1F; color: #F9F8E1; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.55; overflow-x: hidden">
+
+<header style="background: #17120E; border-bottom: 2px solid #17120E">
+<nav style="max-width: 1280px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="#top" aria-label="TIGOM home" style="display: flex"><img src="img/logo.svg" alt="tigom" style="height: 38px; width: auto"></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; font-weight: 600; font-size: 15px">
+<a href="#archive" style="text-decoration: none">Archive</a>
+<a href="#stars" style="text-decoration: none">Stars</a>
+<a href="#giving-back" style="text-decoration: none">Giving back</a>
+<a href="https://instagram.com/tigom_ig" target="_blank" rel="noopener" style="text-decoration: none">Instagram</a>
+<a class="btn" href="https://in.bookmyshow.com/events/tigom-45/et3or79958" target="_blank" rel="noopener" style="text-decoration: none; background: #FFF100; color: #17120E; font-weight: 800; padding: 10px 18px; border-radius: 999px; border: 2px solid #FFF100">Book tickets</a>
+</div>
+</nav>
+</header>
+
+<section id="top" style="position: relative; max-width: 1280px; margin: 0 auto; padding: 56px 24px 64px">
+<div class="two" style="display: flex; gap: 48px; align-items: center">
+<div style="flex: 1 1 560px; min-width: 0; position: relative">
+<p style="margin: 0; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; color: #FFF100">Next show · Christmas Edition</p>
+<h1 style="margin: 10px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(56px, 8vw, 108px); line-height: .9; letter-spacing: -.03em">TIGOM 45</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px">
+<span style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 10px; padding: 8px 14px; font-weight: 700">Sat 19 Dec 2026</span>
+<span style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 10px; padding: 8px 14px; font-weight: 700">5 – 9 pm</span>
+<span style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 10px; padding: 8px 14px; font-weight: 700">TIG, 27 Soundarajan St, T. Nagar</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px">
+<a class="btn" href="https://in.bookmyshow.com/events/tigom-45/et3or79958" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; background: #FFF100; color: #17120E; font-weight: 800; padding: 16px 28px; border-radius: 14px; border: 2px solid #17120E; box-shadow: 5px 5px 0 #17120E; font-size: 20px; padding: 20px 32px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-4a2 2 0 0 1 0-4V5a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z" transform="translate(0 1)"/><path d="M14 5v14" stroke-dasharray="2 2"/></svg> Book on BookMyShow</a>
+<a class="btn" href="https://instagram.com/tigom_ig" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; background: #F9F8E1; color: #17120E; font-weight: 700; padding: 16px 24px; border-radius: 14px; border: 2px solid #17120E; box-shadow: 5px 5px 0 #17120E"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Follow @tigom_ig</a>
+</div>
+<p style="margin: 18px 0 0; font-size: 15px; color: rgba(249,248,225,.85)">Want to perform? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdXpXmWo4YJBW1Mb-cPuJZ0c5CcorUOw8wg8ikOStcVd4KnPA/viewform" target="_blank" rel="noopener" style="font-weight: 700">Register as an artist</a>.</p>
+</div>
+<div class="hide-sm" style="flex: 0 1 420px; position: relative; min-height: 560px">
+<img src="img/e14p.webp" alt="TIGOM 14 Neon poster" style="position: absolute; top: 30px; left: 0; width: 220px; border: 6px solid #F9F8E1; border-radius: 6px; transform: rotate(-9deg); box-shadow: 0 10px 24px rgba(0,0,0,.4)">
+<img src="img/e25p.webp" alt="TIGOM 25 Silver poster" style="position: absolute; bottom: 10px; left: 10px; width: 200px; border: 6px solid #F9F8E1; border-radius: 6px; transform: rotate(7deg); box-shadow: 0 10px 24px rgba(0,0,0,.4)">
+<img src="img/p45.webp" alt="TIGOM 45 Christmas Edition poster" style="position: absolute; top: 0; right: 0; width: 290px; border: 2px solid #17120E; border-radius: 14px; transform: rotate(3deg); box-shadow: 10px 10px 0 #17120E">
+<img class="sticker" src="img/treble.webp" alt="" aria-hidden="true" style="position: absolute; bottom: 0; right: 10px; width: 130px; transform: rotate(10deg)">
+</div>
+</div>
+</section>
+
+<section aria-label="TIGOM in numbers" style="background: #6E2C16; border-top: 2px solid #17120E; border-bottom: 2px solid #17120E">
+<div style="max-width: 1280px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
+<p style="flex: 1 1 260px; margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(26px, 3vw, 38px); line-height: 1.05">Since 15 March 2019.<br>45 editions. One open stage.</p>
+<div style="flex: 2 1 560px; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 18px">
+<div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #FFF100">~80</div><div style="font-size: 14px">in the crowd every night</div></div>
+<div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #FFF100">779</div><div style="font-size: 14px">audience members</div></div>
+<div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #FFF100">446</div><div style="font-size: 14px">artists signed up</div></div>
+<div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #FFF100">1,167</div><div style="font-size: 14px">people in the community</div></div>
+</div>
+</div>
+</section>
+
+<section id="archive" style="max-width: 1280px; margin: 0 auto; padding: 88px 24px">
+<p style="margin: 0; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; color: #FFF100">The archive</p>
+<h2 style="margin: 8px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 64px); line-height: .98; letter-spacing: -.02em">Every TIGOM, every poster.</h2>
+<p style="margin: 12px 0 0; max-width: 620px; color: rgba(249,248,225,.85)">Tap an edition to see its poster, then open every photo from that night.</p>
+
+<div class="two" id="ed-panel" style="margin-top: 32px; background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 24px; padding: 24px; display: flex; gap: 28px; align-items: stretch; box-shadow: 8px 8px 0 #17120E">
+<div style="flex: 0 1 380px; min-width: 0; display: flex">
+<img id="ed-cover" src="" alt="" style="width: 100%; max-height: 520px; object-fit: contain; background: #17120E; border-radius: 14px; border: 2px solid #17120E">
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; color: #8B3A1F">Edition</p>
+<h3 id="ed-title" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(44px, 6vw, 80px); line-height: .9"></h3>
+<div id="ed-theme" style="font-size: 22px; font-weight: 700"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span id="ed-when" style="background: #fff; border: 2px solid #17120E; border-radius: 10px; padding: 6px 12px; font-weight: 600"></span><span id="ed-where" style="background: #fff; border: 2px solid #17120E; border-radius: 10px; padding: 6px 12px; font-weight: 600"></span></div>
+<figure id="ed-video" style="margin: 0; width: 100%; max-width: 420px"><img src="" alt="Clip from the first TIGOM, March 2019" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 14px; border: 2px solid #17120E; background: #17120E"><figcaption style="padding-top: 6px; font-size: 13px; color: #6E2C16">TIGOM 1, on film. <a href="https://www.instagram.com/p/BvO1higlLiQ/" target="_blank" rel="noopener" style="color: #8B3A1F; font-weight: 700">Full video with sound on Instagram</a></figcaption></figure>
+<img id="ed-extra" src="" alt="" loading="lazy" style="width: 100%; max-width: 420px; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; border: 2px solid #17120E">
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<a id="ed-photos" class="btn" href="#" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; background: #17120E; color: #F9F8E1; font-weight: 800; padding: 13px 20px; border-radius: 12px; border: 2px solid #17120E"></a>
+<a id="ed-book" class="btn" href="https://in.bookmyshow.com/events/tigom-45/et3or79958" target="_blank" rel="noopener" style="text-decoration: none; background: #FFF100; color: #17120E; font-weight: 800; padding: 13px 20px; border-radius: 12px; border: 2px solid #17120E">Book TIGOM 45</a>
+</div>
+</div>
+</div>
+
+<div id="ed-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 14px; margin-top: 32px">
+<button class="edcard" type="button" data-n="45" aria-label="TIGOM 45" aria-pressed="false"><img src="img/p45.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#45</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Christmas Edition</div></div></button>
+<button class="edcard" type="button" data-n="44" aria-label="TIGOM 44" aria-pressed="false"><img src="img/p44.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#44</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Diwali Edition</div></div></button>
+<button class="edcard" type="button" data-n="43" aria-label="TIGOM 43" aria-pressed="false"><img src="img/p43.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#43</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Onam Edition</div></div></button>
+<button class="edcard" type="button" data-n="42" aria-label="TIGOM 42" aria-pressed="false"><img src="img/p42.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#42</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Retro Mode</div></div></button>
+<button class="edcard" type="button" data-n="41" aria-label="TIGOM 41" aria-pressed="false"><img src="img/pay41.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#41</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Women&#x27;s Day Special</div></div></button>
+<button class="edcard" type="button" data-n="40" aria-label="TIGOM 40" aria-pressed="false"><img src="img/p40.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#40</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">40 Shades of Green</div></div></button>
+<button class="edcard" type="button" data-n="39" aria-label="TIGOM 39" aria-pressed="false"><img src="img/p39.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#39</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Cricket</div></div></button>
+<button class="edcard" type="button" data-n="38" aria-label="TIGOM 38" aria-pressed="false"><img src="img/p38.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#38</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Holi</div></div></button>
+<button class="edcard" type="button" data-n="37" aria-label="TIGOM 37" aria-pressed="false"><img src="img/e37p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#37</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Feb 2024</div></div></button>
+<button class="edcard" type="button" data-n="36" aria-label="TIGOM 36" aria-pressed="false"><img src="img/e36p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#36</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">13 Jan 2024</div></div></button>
+<button class="edcard" type="button" data-n="35" aria-label="TIGOM 35" aria-pressed="false"><img src="img/e35p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#35</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Pride Edition</div></div></button>
+<button class="edcard" type="button" data-n="34" aria-label="TIGOM 34" aria-pressed="false"><img src="img/e34p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#34</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">20 May 2023</div></div></button>
+<button class="edcard" type="button" data-n="33" aria-label="TIGOM 33" aria-pressed="false"><img src="img/e33a.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#33</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Holi Edition</div></div></button>
+<button class="edcard" type="button" data-n="32" aria-label="TIGOM 32" aria-pressed="false"><img src="img/e32p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#32</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Pongal Edition</div></div></button>
+<button class="edcard" type="button" data-n="31" aria-label="TIGOM 31" aria-pressed="false"><img src="img/e31p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#31</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">5 Nov 2022</div></div></button>
+<button class="edcard" type="button" data-n="30" aria-label="TIGOM 30" aria-pressed="false"><img src="img/e30p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#30</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Tropical</div></div></button>
+<button class="edcard" type="button" data-n="29" aria-label="TIGOM 29" aria-pressed="false"><img src="img/e29p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#29</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">14 Aug 2022</div></div></button>
+<button class="edcard" type="button" data-n="28" aria-label="TIGOM 28" aria-pressed="false"><img src="img/e28p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#28</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Cinema</div></div></button>
+<button class="edcard" type="button" data-n="27" aria-label="TIGOM 27" aria-pressed="false"><img src="img/e27a.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#27</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px"></div></div></button>
+<button class="edcard" type="button" data-n="26" aria-label="TIGOM 26" aria-pressed="false"><img src="img/e26p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#26</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">IPL</div></div></button>
+<button class="edcard" type="button" data-n="25" aria-label="TIGOM 25" aria-pressed="false"><img src="img/e25p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#25</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Silver</div></div></button>
+<button class="edcard" type="button" data-n="24" aria-label="TIGOM 24" aria-pressed="false"><img src="img/e24p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#24</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">12 Feb 2022</div></div></button>
+<button class="edcard" type="button" data-n="23" aria-label="TIGOM 23" aria-pressed="false"><img src="img/p23.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#23</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Rainy Day</div></div></button>
+<button class="edcard" type="button" data-n="22" aria-label="TIGOM 22" aria-pressed="false"><img src="img/p22.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#22</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Carnival</div></div></button>
+<button class="edcard" type="button" data-n="21" aria-label="TIGOM 21" aria-pressed="false"><img src="img/e21p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#21</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">13 Mar 2021</div></div></button>
+<button class="edcard" type="button" data-n="20" aria-label="TIGOM 20" aria-pressed="false"><img src="img/e20p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#20</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">20 Feb 2021</div></div></button>
+<button class="edcard" type="button" data-n="19" aria-label="TIGOM 19" aria-pressed="false"><img src="img/e19p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#19</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Valentine&#x27;s</div></div></button>
+<button class="edcard" type="button" data-n="18" aria-label="TIGOM 18" aria-pressed="false"><img src="img/e18p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#18</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Black n Gold</div></div></button>
+<button class="edcard" type="button" data-n="17" aria-label="TIGOM 17" aria-pressed="false"><img src="img/p17.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#17</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Halloween Party</div></div></button>
+<button class="edcard" type="button" data-n="16" aria-label="TIGOM 16" aria-pressed="false"><img src="img/p16.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#16</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Masked</div></div></button>
+<button class="edcard" type="button" data-n="15" aria-label="TIGOM 15" aria-pressed="false"><img src="img/p15.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#15</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">15 Feb 2020</div></div></button>
+<button class="edcard" type="button" data-n="14" aria-label="TIGOM 14" aria-pressed="false"><img src="img/e14p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#14</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Neon</div></div></button>
+<button class="edcard" type="button" data-n="13" aria-label="TIGOM 13" aria-pressed="false"><img src="img/e13a.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#13</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Sun Music</div></div></button>
+<button class="edcard" type="button" data-n="12" aria-label="TIGOM 12" aria-pressed="false"><img src="img/e12a.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#12</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Vadivelu</div></div></button>
+<button class="edcard" type="button" data-n="11" aria-label="TIGOM 11" aria-pressed="false"><img src="img/e11a.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#11</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Zombie</div></div></button>
+<button class="edcard" type="button" data-n="10" aria-label="TIGOM 10" aria-pressed="false"><img src="img/e10p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#10</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Jigarthanda closing act</div></div></button>
+<button class="edcard" type="button" data-n="9" aria-label="TIGOM 9" aria-pressed="false"><img src="img/e09p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#9</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">7 Sep 2019</div></div></button>
+<button class="edcard" type="button" data-n="8" aria-label="TIGOM 8" aria-pressed="false"><img src="img/e08p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#8</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">11 Aug 2019</div></div></button>
+<button class="edcard" type="button" data-n="7" aria-label="TIGOM 7" aria-pressed="false"><img src="img/e07p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#7</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Sunday Vibes</div></div></button>
+<button class="edcard" type="button" data-n="6" aria-label="TIGOM 6" aria-pressed="false"><img src="img/e06p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#6</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">13 Jul 2019</div></div></button>
+<button class="edcard" type="button" data-n="5" aria-label="TIGOM 5" aria-pressed="false"><img src="img/e05p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#5</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">29 Jun 2019</div></div></button>
+<button class="edcard" type="button" data-n="4" aria-label="TIGOM 4" aria-pressed="false"><img src="img/e04p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#4</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">15 Jun 2019</div></div></button>
+<button class="edcard" type="button" data-n="3" aria-label="TIGOM 3" aria-pressed="false"><img src="img/e03p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#3</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">18 May 2019</div></div></button>
+<button class="edcard" type="button" data-n="2" aria-label="TIGOM 2" aria-pressed="false"><img src="img/e02p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#2</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">20 Apr 2019</div></div></button>
+<button class="edcard" type="button" data-n="1" aria-label="TIGOM 1" aria-pressed="false"><img src="img/e01p.webp" alt="" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 8px 10px; text-align: left"><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.1">#1</div><div style="font-size: 12px; color: #6E2C16; min-height: 17px">Where it all began</div></div></button>
+</div>
+</section>
+
+<section id="stars" style="background: #F9F8E1; color: #17120E; border-top: 2px solid #17120E; border-bottom: 2px solid #17120E">
+<div style="max-width: 1280px; margin: 0 auto; padding: 88px 24px; position: relative">
+<img class="sticker hide-sm" src="img/cuzart.webp" alt="" aria-hidden="true" style="position: absolute; top: 60px; right: 30px; width: 200px; transform: rotate(6deg)">
+<p style="margin: 0; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; color: #8B3A1F">TIGOM alumni</p>
+<h2 style="margin: 8px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 64px); line-height: .98; letter-spacing: -.02em; max-width: 820px">Not your regular alumni book.</h2>
+<p style="margin: 14px 0 0; max-width: 620px; color: #3A2A20">They played our stage in their hustle days. Rappers, singers and comics who found a crowd at TIGOM before the rest of the world caught on. Go follow them.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 22px; margin-top: 40px">
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">AK</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 12</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Asal Kolaar</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Rapper</div>
+<div style="font-size: 14px; color: #3A2A20">“Jorthaale” · “Naa Ready” (Leo)</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/asal_kolaar" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@asal_kolaar</a><a href="https://open.spotify.com/track/4Cc6Nh0GU0AIu3jg9jJv9q" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">PD</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 18</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Paal Dabba</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Rapper</div>
+<div style="font-size: 14px; color: #3A2A20">“Kaathu Mela” · “Oorum Blood”</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://open.spotify.com/track/2YMxiPx0Mu7ap1TYcLtBKE" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">BS</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 10</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Bjorn Surrao</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Singer-songwriter</div>
+<div style="font-size: 14px; color: #3A2A20">“Master the Blaster” (Master)</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/bjornsurrao" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@bjornsurrao</a><a href="https://open.spotify.com/artist/6WaQm4n7YfvvH7r94yMAeu" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">AR</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 5</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Adithya RK</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Singer</div>
+<div style="font-size: 14px; color: #3A2A20">“Bae” (Don)</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/adithyark.music" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@adithyark.music</a><a href="https://open.spotify.com/track/6L23x3xhuF5yQaG1Ei9oDp" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">D</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 28</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Dacalty</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Rapper</div>
+<div style="font-size: 14px; color: #3A2A20">“Sikko Mode” · “Makkamishi”</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/dacalty" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@dacalty</a><a href="https://open.spotify.com/artist/7n15OEL121OCN7hOZnhZEd" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">O</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 3</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Othasevuru</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Tamil indie duo</div>
+<div style="font-size: 14px; color: #3A2A20">“Odi Vilaiyaadu”</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/othasevuru" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@othasevuru</a><a href="https://open.spotify.com/album/5iHHx59ntMBaQ8lOYB5cRB" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">VV</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 1</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Vikkals Vikram</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Stand-up comic</div>
+<div style="font-size: 14px; color: #3A2A20">Vikkals of Vikram</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/vikkals_vikram" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@vikkals_vikram</a><a href="https://www.youtube.com/watch?v=8tfu5mlWedE" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">YouTube</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">FH</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 35</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Faiyaaz Hussain</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Stand-up comic</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/pundank_" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@pundank_</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">O</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 1</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Orjunn</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Music + comedy</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/or.junn" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@or.junn</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">AC</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 4</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Arjun Chidambaram</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Actor</div>
+<div style="font-size: 14px; color: #3A2A20">Thug Life · Ponniyin Selvan</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/arjunchidambaram" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@arjunchidambaram</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">K</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 32</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Kanav</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Artist</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">UT</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 31</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Urban Thozha</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Rapper</div>
+<div style="font-size: 14px; color: #3A2A20">“OTTAM” with Asal Kolaar</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/urbanthozha" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@urbanthozha</a><a href="https://open.spotify.com/album/5yVaHl3QMFTJQelPDxhAbf" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">F</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 1</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">FJ</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Artist</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/naanungalfj" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@naanungalfj</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">T</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 31</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Thajmola</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Artist</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/thajmola" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@thajmola</a><a href="https://open.spotify.com/artist/361xEllKxAW0hPs2wEtGzV" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">SB</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 16</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Sarah Black</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Singer</div>
+<div style="font-size: 14px; color: #3A2A20">“Maname” · “Tharunangal”</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/kingsarahblack" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@kingsarahblack</a><a href="https://open.spotify.com/artist/42HHTJt9IDWgxElbHzZStO" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #17120E; background: #fff">Spotify</a></div>
+</div>
+</article>
+<article style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 20px; overflow: hidden; box-shadow: 5px 5px 0 #17120E; display: flex; flex-direction: column">
+<div style="position: relative">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; background: #8B3A1F; color: #F9F8E1; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; letter-spacing: -.04em; background-image: radial-gradient(rgba(249,248,225,.12) 1.2px,transparent 1.4px); background-size: 18px 18px">RR</div>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFF100; border: 2px solid #17120E; border-radius: 8px; padding: 3px 9px; font-size: 12px; font-weight: 800; transform: rotate(-3deg)">First stage: TIGOM 31</span>
+</div>
+<div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px; line-height: 1.1">Raavana Ram</h3>
+<div style="font-size: 14px; font-weight: 600; color: #8B3A1F">Freestyle rapper</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px"><a href="https://instagram.com/raavanaa_ram" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 12px; border-radius: 999px; border: 1.5px solid #17120E; font-size: 13px; font-weight: 700; color: #F9F8E1; background: #17120E"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@raavanaa_ram</a></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+
+<section id="giving-back" style="background: #F9F8E1; color: #17120E; border-top: 2px solid #17120E; border-bottom: 2px solid #17120E">
+<div style="max-width: 1280px; margin: 0 auto; padding: 88px 24px">
+<div class="two" style="display: flex; gap: 48px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; color: #8B3A1F">Giving back</p>
+<h2 style="margin: 8px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 64px); line-height: .98; letter-spacing: -.02em">The money goes back to the artists.</h2>
+<p style="margin: 16px 0 0; max-width: 520px; color: #3A2A20">TIGOM is non-profit. After each edition, the proceeds are paid out to the artists who performed that night, and we post the proof on Instagram.</p>
+<a class="btn" href="https://instagram.com/tigom_ig" target="_blank" rel="noopener" style="margin-top: 24px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; background: #17120E; color: #F9F8E1; font-weight: 800; padding: 14px 22px; border-radius: 14px; border: 2px solid #17120E">See the receipts on @tigom_ig</a>
+</div>
+<div style="flex: 1 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start">
+<figure style="margin: 0; background: #fff; border: 2px solid #17120E; padding: 10px 10px 14px; box-shadow: 6px 6px 0 #17120E; transform: rotate(-2.5deg)"><img src="img/pay41.webp" alt="TIGOM 41 · ₹1,359.54 per artist payout screenshots from @tigom_ig" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><figcaption style="padding-top: 8px; font-weight: 800; font-size: 14px">TIGOM 41 · ₹1,359.54 per artist</figcaption></figure>
+<figure style="margin: 0;  margin-top: 36px; background: #fff; border: 2px solid #17120E; padding: 10px 10px 14px; box-shadow: 6px 6px 0 #17120E; transform: rotate(2deg)"><img src="img/pay40.webp" alt="TIGOM 40 · ₹1,000 per artist payout screenshots from @tigom_ig" loading="lazy" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><figcaption style="padding-top: 8px; font-weight: 800; font-size: 14px">TIGOM 40 · ₹1,000 per artist</figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+
+<section id="whatsapp" style="max-width: 1280px; margin: 0 auto; padding: 88px 24px">
+<div class="two" style="background: #FFF100; color: #17120E; border: 2px solid #17120E; border-radius: 28px; padding: 48px; display: flex; gap: 40px; align-items: center; box-shadow: 10px 10px 0 #17120E">
+<div style="flex: 1; min-width: 0">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(34px, 4.5vw, 56px); line-height: 1; letter-spacing: -.02em">Never miss a TIGOM.</h2>
+<p style="margin: 14px 0 0; max-width: 560px">Lineups, ticket drops and open calls for artists land on @tigom_ig first. Our WhatsApp community is coming soon.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px">
+<a class="btn" href="https://instagram.com/tigom_ig" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; background: #17120E; color: #F9F8E1; font-weight: 800; padding: 16px 26px; border-radius: 14px; border: 2px solid #17120E"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Follow @tigom_ig</a>
+</div>
+</div>
+<img class="sticker hide-sm" src="img/singer.webp" alt="" aria-hidden="true" style="width: 220px; transform: rotate(5deg)">
+</div>
+</section>
+
+<section id="involved" style="max-width: 1280px; margin: 0 auto; padding: 0 24px 88px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 22px; padding: 24px; display: flex; gap: 16px; align-items: center">
+<img src="img/guitarist.webp" alt="" aria-hidden="true" style="height: 110px; width: auto">
+<div><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px">Perform</h3><p style="margin: 4px 0 10px; font-size: 15px; color: #3A2A20">Every act gets a real crowd.</p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdXpXmWo4YJBW1Mb-cPuJZ0c5CcorUOw8wg8ikOStcVd4KnPA/viewform" target="_blank" rel="noopener" style="color: #8B3A1F; font-weight: 700">Register to perform →</a></div>
+</div>
+<div style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 22px; padding: 24px; display: flex; gap: 16px; align-items: center">
+<img src="img/photog.webp" alt="" aria-hidden="true" style="height: 110px; width: auto">
+<div><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px">Volunteer</h3><p style="margin: 4px 0 10px; font-size: 15px; color: #3A2A20">Entry, sound, photos or reels.</p><a href="https://wa.me/919940237330?text=Hi%2C%20I%27d%20like%20to%20volunteer%20at%20TIGOM" target="_blank" rel="noopener" style="color: #8B3A1F; font-weight: 700">Sign up →</a></div>
+</div>
+<div style="background: #F9F8E1; color: #17120E; border: 2px solid #17120E; border-radius: 22px; padding: 24px; display: flex; gap: 16px; align-items: center">
+<img src="img/tea.webp" alt="" aria-hidden="true" style="height: 110px; width: auto">
+<div><h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px">Partner</h3><p style="margin: 4px 0 10px; font-size: 15px; color: #3A2A20">Sponsor or host an edition.</p><a href="https://wa.me/919940237330?text=Hi%2C%20I%27d%20like%20to%20partner%20with%20TIGOM" target="_blank" rel="noopener" style="color: #8B3A1F; font-weight: 700">Talk to us →</a></div>
+</div>
+</div>
+</section>
+
+<footer style="background: #17120E">
+<div style="max-width: 1280px; margin: 0 auto; padding: 44px 24px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px">’Cause art needs an audience.</span><span style="font-size: 14px; color: rgba(249,248,225,.75)">A non-profit by The Internet Generation.</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; font-weight: 600">
+<a href="https://in.bookmyshow.com/events/tigom-45/et3or79958" target="_blank" rel="noopener" style="text-decoration: none">Tickets</a>
+<a href="https://instagram.com/tigom_ig" target="_blank" rel="noopener" style="text-decoration: none">Instagram</a>
+</div>
+<a href="tel:+919940237330" style="margin-left: auto; text-decoration: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px; color: #FFF100">+91 99402 37330</a>
+</div>
+</footer>
+</div>
+<script>
+(function () {
+  var D = {"45": {"n": "45", "when": "Dec 2026", "where": "TIG, T. Nagar", "theme": "Christmas Edition", "cover": "img/p45.webp", "extra": "", "video": "", "photos": ""}, "44": {"n": "44", "when": "11 Oct 2025", "where": "OG Mottamaadi", "theme": "Diwali Edition", "cover": "img/p44.webp", "extra": "", "video": "", "photos": ""}, "43": {"n": "43", "when": "Sep 2025", "where": "Arena, ECR", "theme": "Onam Edition", "cover": "img/p43.webp", "extra": "", "video": "", "photos": ""}, "42": {"n": "42", "when": "7 Jun 2025", "where": "OG Mottamaadi", "theme": "Retro Mode", "cover": "img/p42.webp", "extra": "", "video": "", "photos": ""}, "41": {"n": "41", "when": "8 Mar 2025", "where": "OG Mottamaadi", "theme": "Women's Day Special", "cover": "img/pay41.webp", "extra": "", "video": "", "photos": ""}, "40": {"n": "40", "when": "25 Jan 2025", "where": "OG Mottamaadi", "theme": "40 Shades of Green", "cover": "img/p40.webp", "extra": "", "video": "", "photos": ""}, "39": {"n": "39", "when": "4 May 2024", "where": "OG Mottamaadi", "theme": "Cricket", "cover": "img/p39.webp", "extra": "", "video": "", "photos": ""}, "38": {"n": "38", "when": "23 Mar 2024", "where": "TIG, T. Nagar", "theme": "Holi", "cover": "img/p38.webp", "extra": "", "video": "", "photos": ""}, "37": {"n": "37", "when": "Feb 2024", "where": "", "theme": "TIGOM 37", "cover": "img/e37p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1vvaPp_Fl1NKRlkmgRrTPBYc-c5zk8IVf"}, "36": {"n": "36", "when": "13 Jan 2024", "where": "TIG-OG Mottamaadi", "theme": "TIGOM 36", "cover": "img/e36p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/11yZMezqRk8BkraCiTHwXjE3JDw0fr9oE"}, "35": {"n": "35", "when": "24 Jun 2023", "where": "Euphoria, T. Nagar", "theme": "Pride Edition", "cover": "img/e35p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1lYko97C_yLpzmTeIdlKnN_kZt-3tFEqI"}, "34": {"n": "34", "when": "20 May 2023", "where": "OG Mottamaadi", "theme": "TIGOM 34", "cover": "img/e34p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1opFv96Kl2OuEH4D-JbCB2UzQmAsSABGu"}, "33": {"n": "33", "when": "Mar 2023", "where": "Eatalica", "theme": "Holi Edition", "cover": "img/e33a.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1IG7hxtYHGlMAv1VCKhanFHTcEEcwDLbD"}, "32": {"n": "32", "when": "Jan 2023", "where": "", "theme": "Pongal Edition", "cover": "img/e32p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1RJ-RTeyrrZJVuMan8wkFr-fxKXRlFFiG"}, "31": {"n": "31", "when": "5 Nov 2022", "where": "24 The Spirit", "theme": "TIGOM 31", "cover": "img/e31p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1vtvdzrUmzRm_-2ACuIUSOiE0W5mRLmL6"}, "30": {"n": "30", "when": "1 Oct 2022", "where": "TIG, T. Nagar", "theme": "Tropical", "cover": "img/e30p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/19YxLXNtxj4DusvvXVXnhbVTuWklL4MzC"}, "29": {"n": "29", "when": "14 Aug 2022", "where": "Gully Bar, Kilpauk", "theme": "TIGOM 29", "cover": "img/e29p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1LrTFJZhCkefJWHx3mzy_GfDfEJKJb_NT"}, "28": {"n": "28", "when": "18 Jun 2022", "where": "24 The Spirit", "theme": "Cinema", "cover": "img/e28p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/18AiOYlpLaZUp8684R9DqriQ8h3mu3cyi"}, "27": {"n": "27", "when": "", "where": "Garrison", "theme": "TIGOM 27", "cover": "img/e27a.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1suJiUoDXiKPpr_A4OjoE7s3O7LMeHLpm"}, "26": {"n": "26", "when": "9 Apr 2022", "where": "24 The Spirit", "theme": "IPL", "cover": "img/e26p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/19sCjcpDoXw1i1I-qJRibC9nhTQNu6BcF"}, "25": {"n": "25", "when": "27 Mar 2022", "where": "TIG, T. Nagar", "theme": "Silver", "cover": "img/e25p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1bKcUU4Q1S00Hx0UjlBFnYee2FRn3cqxS"}, "24": {"n": "24", "when": "12 Feb 2022", "where": "24 The Spirit", "theme": "TIGOM 24", "cover": "img/e24p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1EMaAsk9hXdxaj3Ulw67LO8aBOG9kwOKc"}, "23": {"n": "23", "when": "4 Dec 2021", "where": "24 The Spirit", "theme": "Rainy Day", "cover": "img/p23.webp", "extra": "img/e23a.webp", "video": "", "photos": "https://drive.google.com/drive/folders/1YmzCnx5TKHHSMExscgFWDMq3F8OPzLGu"}, "22": {"n": "22", "when": "26 Sep 2021", "where": "TIG, T. Nagar", "theme": "Carnival", "cover": "img/p22.webp", "extra": "img/e22a.webp", "video": "", "photos": "https://drive.google.com/drive/folders/15U3LQBy3SgiHxspHuOYb6EAS3sYaHqn2"}, "21": {"n": "21", "when": "13 Mar 2021", "where": "Barracks, T. Nagar", "theme": "TIGOM 21", "cover": "img/e21p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1VIH-TFkRLxKpbocl_JsjmJ_TvsO9q_Fg"}, "20": {"n": "20", "when": "20 Feb 2021", "where": "Hencock Pub", "theme": "TIGOM 20", "cover": "img/e20p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1uMfa1udKE7Jx4Yle_rYIYfIQgqth1PM3"}, "19": {"n": "19", "when": "13 Feb 2021", "where": "TIG, T. Nagar", "theme": "Valentine's", "cover": "img/e19p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1Pg8nGG_2n6I6Umcy_tJ2DHFQin0jjmLr"}, "18": {"n": "18", "when": "23 Jan 2021", "where": "Hix Bar, Adyar", "theme": "Black n Gold", "cover": "img/e18p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1pFdidrGlXnEh1-537HrlCdbxJARuJoLt"}, "17": {"n": "17", "when": "31 Oct 2020", "where": "Hakkuna Mattata, Anna Nagar", "theme": "Halloween Party", "cover": "img/p17.webp", "extra": "img/e17a.webp", "video": "", "photos": "https://drive.google.com/drive/folders/1hZpdj8HqT9BDO-hfZ-RpIojS0SbaShvo"}, "16": {"n": "16", "when": "26 Sep 2020", "where": "TIG, T. Nagar", "theme": "Masked", "cover": "img/p16.webp", "extra": "img/e16a.webp", "video": "", "photos": "https://drive.google.com/drive/folders/1QulRgEDIfrHHGPSaD7YFbA1JwFyMBAgS"}, "15": {"n": "15", "when": "15 Feb 2020", "where": "Time Square, T. Nagar", "theme": "TIGOM 15", "cover": "img/p15.webp", "extra": "img/e15a.webp", "video": "", "photos": "https://drive.google.com/drive/folders/1HU4zmGiFzVZlI2gUslUqvZAPNZ3VhbXa"}, "14": {"n": "14", "when": "11 Jan 2020", "where": "TIG, T. Nagar", "theme": "Neon", "cover": "img/e14p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1vDl_Ndx0UegQcfji6f2XbdgU8hhCrG6f"}, "13": {"n": "13", "when": "", "where": "", "theme": "Sun Music", "cover": "img/e13a.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1hRQX4k9CKOGV9y0XSxZzvD_ctHUSN1gy"}, "12": {"n": "12", "when": "", "where": "", "theme": "Vadivelu", "cover": "img/e12a.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1FJYzps8vdvkgBTiNGhvvVmyffn0A86TM"}, "11": {"n": "11", "when": "", "where": "", "theme": "Zombie", "cover": "img/e11a.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1UTqzE2IWFq2wKOxZPThj6sioyAunUmVC"}, "10": {"n": "10", "when": "28 Sep 2019", "where": "TIG, T. Nagar", "theme": "Jigarthanda closing act", "cover": "img/e10p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1FanN5pJaJy3r8ZuY8HOQK_CnhLDGM9pN"}, "9": {"n": "9", "when": "7 Sep 2019", "where": "T. Nagar", "theme": "TIGOM 9", "cover": "img/e09p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1QDulGfXFUKEyeh1hSd6gF72B2cat7grT"}, "8": {"n": "8", "when": "11 Aug 2019", "where": "T. Nagar", "theme": "TIGOM 8", "cover": "img/e08p.webp", "extra": "img/e08a.webp", "video": "", "photos": "https://drive.google.com/drive/folders/1KRYzXzQRG972ilhStuNYCB-3wpuCFW4b"}, "7": {"n": "7", "when": "28 Jul 2019", "where": "T. Nagar", "theme": "Sunday Vibes", "cover": "img/e07p.webp", "extra": "img/e07b.webp", "video": "", "photos": "https://drive.google.com/drive/folders/16gbZ3kdbRBmgUVW_V4eOXjSO7Sf_BO9R"}, "6": {"n": "6", "when": "13 Jul 2019", "where": "T. Nagar", "theme": "TIGOM 6", "cover": "img/e06p.webp", "extra": "img/e06a.webp", "video": "", "photos": "https://drive.google.com/drive/folders/1GS-pasJxnLEo3P2vQykxmg85p6LNMXG4"}, "5": {"n": "5", "when": "29 Jun 2019", "where": "T. Nagar", "theme": "TIGOM 5", "cover": "img/e05p.webp", "extra": "", "video": "", "photos": "https://drive.google.com/drive/folders/1xfAgieKZjWfa5nmhPoekS8PD96QMQJhO"}, "4": {"n": "4", "when": "15 Jun 2019", "where": "", "theme": "TIGOM 4", "cover": "img/e04p.webp", "extra": "", "video": "", "photos": ""}, "3": {"n": "3", "when": "18 May 2019", "where": "T. Nagar", "theme": "TIGOM 3", "cover": "img/e03p.webp", "extra": "img/e03b.webp", "video": "", "photos": "https://drive.google.com/drive/folders/1TBnQKsn2NWaHae9l0xwNQcIi-wrFt_N8"}, "2": {"n": "2", "when": "20 Apr 2019", "where": "TIG, T. Nagar", "theme": "TIGOM 2", "cover": "img/e02p.webp", "extra": "img/e02a.webp", "video": "", "photos": "https://drive.google.com/drive/folders/1FanN5pJaJy3r8ZuY8HOQK_CnhLDGM9pN"}, "1": {"n": "1", "when": "15 Mar 2019", "where": "", "theme": "Where it all began", "cover": "img/e01p.webp", "extra": "", "video": "img/gif1.gif", "photos": "https://drive.google.com/drive/folders/1FanN5pJaJy3r8ZuY8HOQK_CnhLDGM9pN"}};
+  var $ = function (id) { return document.getElementById(id); };
+  function show(n, scroll) {
+    var e = D[n]; if (!e) return;
+    $('ed-cover').src = e.cover; $('ed-cover').alt = 'TIGOM ' + n + ' poster';
+    $('ed-title').textContent = 'TIGOM ' + n;
+    $('ed-theme').textContent = e.theme;
+    $('ed-when').textContent = e.when; $('ed-when').style.display = e.when ? '' : 'none';
+    $('ed-where').textContent = e.where; $('ed-where').style.display = e.where ? '' : 'none';
+    $('ed-video').style.display = e.video ? '' : 'none'; if (e.video) $('ed-video').querySelector('img').src = e.video;
+    $('ed-extra').style.display = e.extra ? '' : 'none'; if (e.extra) { $('ed-extra').src = e.extra; $('ed-extra').alt = 'From TIGOM ' + n; }
+    $('ed-photos').style.display = e.photos ? '' : 'none'; $('ed-photos').href = e.photos || '#';
+    $('ed-photos').textContent = 'See all TIGOM ' + n + ' photos \u2192';
+    $('ed-book').style.display = n === '45' ? '' : 'none';
+    document.querySelectorAll('#ed-grid .edcard').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.n === n ? 'true' : 'false'); });
+    if (scroll) $('ed-panel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  document.querySelectorAll('#ed-grid .edcard').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.n, true); }); });
+  show('1', false);
+})();
+</script>
 </body>
 </html>
