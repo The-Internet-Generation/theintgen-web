@@ -1,0 +1,48 @@
+/* /tighq/booking.css: TigHQ booking sheet (uses the page's CSS variables) */
+.bk{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;background:rgba(17,15,14,.6);padding:20px}
+.bk.open{display:flex}
+.bk-card{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;width:100%;max-width:560px;max-height:calc(100vh - 40px);overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.bk-head{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--border);z-index:1}
+.bk-head h4{font-size:24px;font-weight:700;letter-spacing:-.5px}
+.bk-x{width:38px;height:38px;border-radius:4px;border:1px solid var(--border);background:var(--card);cursor:pointer;font-size:16px}
+.bk-body{padding:6px 22px 22px}
+.bk-step{padding:16px 0;border-bottom:1px dashed var(--border)}
+.bk-step:last-child{border-bottom:0}
+.bk-lbl{font-family:'Jersey 15',monospace;font-size:13px;letter-spacing:.18em;color:var(--dim);margin-bottom:10px;text-transform:uppercase}
+.bk-chips{display:flex;flex-wrap:wrap;gap:8px}
+.bk-chip{border:1px solid var(--border);background:var(--card);border-radius:4px;padding:9px 13px;font-size:15px;cursor:pointer;line-height:1.2;text-align:left}
+.bk-chip small{display:block;font-size:12px;color:var(--muted)}
+.bk-chip:hover:not(:disabled){border-color:var(--text)}
+.bk-chip.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.bk-chip.on small{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.bk-chip:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.bk-dates{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.bk-dates .bk-chip{flex:0 0 auto;text-align:center;min-width:62px}
+.bk-times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bk-times .bk-chip{text-align:center}
+.bk-sub{font-size:13px;color:var(--muted);margin:10px 0 6px}
+.bk-sub:first-child{margin-top:0}
+.bk-hint{font-size:13px;color:var(--muted);margin-top:8px}
+.bk-field{display:block;margin-bottom:10px}
+.bk-field span{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+.bk-field input{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--border);border-radius:4px;background:var(--card);color:var(--text)}
+.bk-field input:focus{outline:2px solid var(--red);outline-offset:-1px}
+.bk-sum{background:var(--surface);border-radius:6px;padding:14px 16px;font-size:15px}
+.bk-sum .ln{display:flex;justify-content:space-between;padding:3px 0;color:var(--muted)}
+.bk-sum .tot{color:var(--text);font-weight:700;font-size:19px;border-top:1px solid var(--border);margin-top:6px;padding-top:8px}
+.bk-pay{width:100%;justify-content:center;margin-top:14px;font-size:18px;padding:16px}
+.bk-pay:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.bk-msg{margin-top:12px;font-size:14px;padding:10px 12px;border-radius:4px;background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--text);display:none}
+.bk-msg.show{display:block}
+.bk-msg a{text-decoration:underline}
+.bk-done{text-align:center;padding:30px 10px}
+.bk-done .big{font-size:44px;margin-bottom:6px}
+.bk-done h5{font-size:26px;letter-spacing:-.5px;margin-bottom:10px}
+.bk-done dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;text-align:left;max-width:340px;margin:18px auto;font-size:15px}
+.bk-done dt{color:var(--muted)}
+.bk-test{font-family:'Jersey 15',monospace;font-size:12px;letter-spacing:.14em;color:var(--amber);margin-left:8px}
+@media(max-width:640px){
+  .bk{padding:0;align-items:flex-end}
+  .bk-card{max-height:92vh;border-radius:12px 12px 0 0}
+  .bk-times{grid-template-columns:repeat(3,1fr)}
+}

@@ -310,6 +310,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
 }
 @media (max-width:520px){ .ticks{grid-template-columns:1fr} .rate{min-width:0;font-size:13px} .rate th,.rate td{padding:10px 8px} .rate tbody th{white-space:normal} .rate td{font-size:15px} .rate thead th{font-size:11px;letter-spacing:.05em} .rate-wrap{margin-left:-6px;margin-right:-6px} }
 </style>
+<link rel="stylesheet" href="/tighq/booking.css">
 </head>
 <body>
 
@@ -341,7 +342,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
         <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
       </button>
-      <a class="btn btn-red" data-wa="Hi! I'd like to book a space at TigHQ." href="#">BOOK NOW</a>
+      <button type="button" class="btn btn-red" data-book="">BOOK NOW</button>
     </div>
   </div>
   <div class="mnav"><a href="#kitchen">Kitchen</a><a href="#podcast">Podcast</a><a href="#coworking">Co-Working</a><a href="#events">Event Space</a><a href="#edit">Edit Stations</a><a href="#stream">StreamPod</a><a href="#membership">Membership</a></div>
@@ -354,7 +355,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
       <h1>The kitchen studio <span>in the heart of Chennai.</span></h1>
       <p class="lead">A camera-ready kitchen for food shoots, recipe videos and brand campaigns. Plus a podcast studio, co-working desks, an event space, edit stations and a stream pod, all under one roof in T. Nagar.</p>
       <div class="ctas">
-        <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book the Kitchen Studio at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK THE KITCHEN</a>
+        <button type="button" class="btn btn-red" data-book="kitchen">BOOK THE KITCHEN</button>
         <a class="btn btn-ghost" href="#kitchen">See kitchen rates ↓</a>
       </div>
       <div class="quick"><a href="kitchen-studio/"><span>Kitchen Studio</span><b>from ₹2,000/hr</b></a><a href="#podcast"><span>Podcast Studio</span><b>from ₹1,750/hr</b></a><a href="#coworking"><span>Hot desk</span><b>₹200/hr</b></a><a href="#events"><span>Event Space</span><b>on request</b></a><a href="#edit"><span>Edit station</span><b>₹400/hr</b></a><a href="#stream"><span>StreamPod</span><b>₹500/hr</b></a></div>
@@ -413,7 +414,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
         <p class="sub">A kitchen studio in Chennai, built to shoot food.</p>
         <p class="lead">A fully working modular kitchen made for recipe videos, food styling, product shots and brand campaigns. Walk in, switch on the lights, start cooking on camera.</p>
         <ul class="ticks"><li>Modular kitchen with a movable island counter</li><li>Gas hob, sink and working appliances</li><li>Aesthetic serverware for plating and styling</li><li>Open timber shelving as a ready backdrop</li><li>LED shoot lighting and a macro lens</li><li>In-house professional chef on request</li></ul>
-        <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book the Kitchen Studio at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK THE KITCHEN</a> <a class="btn btn-ghost" href="kitchen-studio/">Full kitchen studio details →</a>
+        <button type="button" class="btn btn-red" data-book="kitchen">BOOK THE KITCHEN</button> <a class="btn btn-ghost" href="kitchen-studio/">Full kitchen studio details →</a>
       </div>
     </div>
     <div class="rate-wrap"><table class="rate"><thead><tr><th>Kitchen Studio</th><th>Per hour<small>2 hr min</small></th><th>Half day<small>4.5 hrs</small></th><th>Full day<small>9 hrs</small></th></tr></thead><tbody><tr><th scope="row">Studio only (no camera)</th><td>₹2,000</td><td>₹7,500</td><td>₹14,000</td></tr><tr><th scope="row">1 camera setup</th><td>₹2,750</td><td>₹10,000</td><td>₹18,000</td></tr><tr><th scope="row">2 camera setup</th><td>₹3,400</td><td>₹12,000</td><td>₹21,000</td></tr><tr><th scope="row">3 camera setup</th><td>₹4,000</td><td>₹14,000</td><td>₹24,500</td></tr><tr class="addon"><th scope="row">DOP</th><td>₹600</td><td>₹2,000</td><td>₹3,500</td></tr><tr class="addon"><th scope="row">DOP with assistant</th><td>₹1,000</td><td>₹3,000</td><td>₹5,000</td></tr></tbody></table></div><p class="rate-note">All prices exclude 18% GST. Light cleanup is included; heavy frying or a deep clean is ₹750. A DOP with assistant is recommended for 3-camera shoots.</p>
@@ -438,7 +439,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
         <p class="sub">Hit record. We&#x27;ll handle the rest.</p>
         <p class="lead">A 115 sq ft acoustically treated room for two to three people, set up for audio and video podcasts. Bring your guest and your questions.</p>
         <ul class="ticks"><li>Acoustic treatment and studio curtains</li><li>Broadcast mics and a multi-track recorder</li><li>Studio headphones for every seat</li><li>Key lights with softboxes</li><li>Up to 3 cameras for multi-angle video</li><li>Studio tech on request</li></ul>
-        <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book the Podcast Studio at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK THE STUDIO</a>
+        <button type="button" class="btn btn-red" data-book="podcast">BOOK THE STUDIO</button>
       </div>
     </div>
     <div class="rate-wrap"><table class="rate"><thead><tr><th>Podcast Studio</th><th>Per hour<small>2 hr min</small></th><th>Half day<small>4.5 hrs</small></th><th>Full day<small>9 hrs</small></th></tr></thead><tbody><tr><th scope="row">Audio only (no camera)</th><td>₹1,750</td><td>₹6,000</td><td>₹11,500</td></tr><tr><th scope="row">1 camera setup</th><td>₹2,750</td><td>₹9,500</td><td>₹16,500</td></tr><tr><th scope="row">2 camera setup</th><td>₹3,400</td><td>₹11,500</td><td>₹19,500</td></tr><tr><th scope="row">3 camera setup</th><td>₹4,000</td><td>₹13,500</td><td>₹23,000</td></tr><tr class="addon"><th scope="row">Studio tech</th><td>₹600</td><td>₹2,000</td><td>₹3,500</td></tr><tr class="addon"><th scope="row">Studio tech with assistant</th><td>₹1,000</td><td>₹3,000</td><td>₹5,000</td></tr></tbody></table></div><p class="rate-note">All prices exclude 18% GST.</p>
@@ -463,7 +464,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
         <p class="sub">Six hot desks. Quiet at 9, buzzing by 11.</p>
         <p class="lead">A shared floor for freelancers, remote workers and creators. Drag the slider to fill the room.</p>
         <ul class="ticks"><li>6 hot desks with ergonomic chairs</li><li>A power track at every seat</li><li>High-speed fibre with a backup line</li><li>Air-conditioned, with a pantry</li></ul>
-        <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book a hot desk at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK A DESK</a>
+        <button type="button" class="btn btn-red" data-book="desk">BOOK A DESK</button>
       </div>
     </div>
     <div class="rate-wrap"><table class="rate"><thead><tr><th>Hot desk</th><th>Per hour</th><th>Day pass<small>6 hrs</small></th><th>Monthly</th></tr></thead><tbody><tr><th scope="row">Hot desk</th><td>₹200</td><td>₹650</td><td>₹10,000</td></tr></tbody></table></div><p class="rate-note">All prices exclude 18% GST.</p>
@@ -522,7 +523,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
         <p class="sub">Sit down with footage. Walk out with a cut.</p>
         <p class="lead">A cool, 120 sq ft edit room with three workstations running a full professional editing suite. No more internet-café rigs.</p>
         <ul class="ticks"><li>3 editing workstations</li><li>Professional editing software installed</li><li>Dedicated 2-ton AC for the room</li><li>UPS and inverter backup</li></ul>
-        <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book an edit station at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK A STATION</a>
+        <button type="button" class="btn btn-red" data-book="edit">BOOK A STATION</button>
       </div>
     </div>
     <div class="rate-wrap"><table class="rate"><thead><tr><th>Per workstation</th><th>Per hour<small>2 hr min</small></th><th>Half shift<small>4 hrs</small></th><th>Full shift<small>8 hrs</small></th><th>Weekly<small>5 shifts</small></th><th>Monthly</th></tr></thead><tbody><tr><th scope="row">Edit station</th><td>₹400</td><td>₹1,400</td><td>₹2,500</td><td>₹11,000</td><td>₹20,000</td></tr></tbody></table></div><p class="rate-note">All prices exclude 18% GST. Need a hand? An editor on demand is ₹500/hr.</p>
@@ -552,7 +553,7 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
         <p class="sub">Sit down. Go live.</p>
         <p class="lead">A 149 sq ft stream pod that&#x27;s ready the moment you sit down. Made for gamers, educators, live commerce and live podcasts.</p>
         <ul class="ticks"><li>Pre-configured streaming PC</li><li>Camera, mic and capture hardware</li><li>Dedicated streaming lights</li><li>10% off bookings after 8 PM</li></ul>
-        <a class="btn btn-red btn-wa" data-wa="Hi! I&#x27;d like to book the StreamPod at TigHQ." href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 .1C5.4.1.1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9S18.6.1 12 .1z"/></svg> BOOK THE POD</a>
+        <button type="button" class="btn btn-red" data-book="stream">BOOK THE POD</button>
       </div>
     </div>
     <div class="rate-wrap"><table class="rate"><thead><tr><th>StreamPod</th><th>Per hour<small>2 hr min</small></th><th>Half shift<small>4 hrs</small></th><th>Full shift<small>8 hrs</small></th><th>Weekly</th></tr></thead><tbody><tr><th scope="row">Stream pod</th><td>₹500</td><td>₹1,800</td><td>₹3,400</td><td>₹15,000</td></tr><tr class="addon"><th scope="row">Extra camera</th><td>₹750</td><td>₹2,500</td><td>₹4,000</td><td>–</td></tr><tr class="addon"><th scope="row">Stream producer</th><td>₹500</td><td>₹1,800</td><td>₹3,400</td><td>–</td></tr></tbody></table></div><p class="rate-note">All prices exclude 18% GST. Night discount: 10% off bookings after 8 PM.</p>
@@ -791,5 +792,6 @@ footer{padding:60px 0 40px;border-top:1px solid var(--border)}
   }); });
 })();
 </script>
+<script src="/tighq/booking.js" defer></script>
 </body>
 </html>
